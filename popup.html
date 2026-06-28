@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="cl-pop">
+
+    <div id="cl-view-list" class="cl-screen">
+      <header class="cl-fixed">
+        <div class="cl-list-header-row">
+          <div>
+            <h1>Whoizit</h1>
+            <p class="cl-tagline">Your novels</p>
+          </div>
+          <button id="new-novel-toggle" class="cl-icon-btn cl-add-icon" title="New novel">+</button>
+        </div>
+        <div id="new-novel-form" hidden class="cl-add-form">
+          <input id="new-novel-input" class="cl-input" placeholder="Novel name…" />
+          <div class="cl-row-gap">
+            <button id="new-novel-btn" class="cl-btn">Create</button>
+            <button id="new-novel-cancel" class="cl-link-btn">Cancel</button>
+          </div>
+        </div>
+      </header>
+
+      <div id="novel-list" class="cl-scroll-area"></div>
+
+      <footer class="cl-fixed">
+        <div id="active-indicator" class="cl-active-indicator"></div>
+        <div class="cl-list-footer">
+          <button id="export-btn" class="cl-link-btn">Export</button>
+          <button id="import-btn" class="cl-link-btn">Import</button>
+        </div>
+      </footer>
+    </div>
+
+    <div id="cl-view-novel" class="cl-screen" hidden>
+      <header class="cl-fixed">
+        <div class="cl-novel-header">
+          <button id="back-btn" class="cl-icon-btn" title="Back">‹</button>
+          <h2 id="novel-title"></h2>
+          <button id="menu-btn" class="cl-icon-btn" title="More">⋯</button>
+          <div id="menu-dropdown" class="cl-menu-dropdown" hidden>
+            <button id="scan-toggle-btn" class="cl-menu-item">Paste text to find names</button>
+            <button id="remove-novel-btn" class="cl-menu-item danger">Delete this novel</button>
+          </div>
+        </div>
+
+        <div class="cl-bookmark-row">
+          <input id="bm-chapter" class="cl-input cl-bookmark-input" placeholder="Chapter you're on…" />
+          <button id="bm-open" class="cl-icon-btn" title="Open saved link">🔗</button>
+          <button id="bm-save-tab" class="cl-icon-btn" title="Save current tab as bookmark">📌</button>
+        </div>
+        <div id="bm-status" class="cl-bm-status"></div>
+
+        <div class="cl-toolbar">
+          <input id="cl-search" class="cl-input cl-search-input" placeholder="Search…" />
+          <button id="show-add-btn" class="cl-icon-btn cl-add-icon" title="Add character">+</button>
+        </div>
+
+        <div id="add-form" hidden class="cl-add-form">
+          <input id="add-name" class="cl-input" placeholder="Name" />
+          <input id="add-aliases" class="cl-input" placeholder="Aliases, comma separated (optional)" />
+          <textarea id="add-desc" class="cl-textarea" placeholder="Description (optional)"></textarea>
+          <div class="cl-row-gap">
+            <button id="add-submit" class="cl-btn">Save</button>
+            <button id="add-cancel" class="cl-link-btn">Cancel</button>
+          </div>
+        </div>
+
+        <div id="scan-panel" hidden class="cl-add-form">
+          <textarea id="scan-text" class="cl-textarea" placeholder="Paste chapter text here…"></textarea>
+          <button id="scan-btn" class="cl-btn cl-btn-ghost">Suggest names</button>
+          <div id="scan-results" class="cl-scan-results"></div>
+        </div>
+      </header>
+
+      <div id="cl-list" class="cl-scroll-area"></div>
+    </div>
+
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
