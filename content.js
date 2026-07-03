@@ -1,5 +1,14 @@
 (function () {
   if (window.__castLedgerInjected) return;
+  // Don't run on extension pages or Anthropic/Claude pages
+  const host = location.hostname;
+  if (
+    location.protocol === 'chrome-extension:' ||
+    location.protocol === 'moz-extension:' ||
+    host === 'claude.ai' ||
+    host === 'anthropic.com' ||
+    host.endsWith('.anthropic.com')
+  ) return;
   window.__castLedgerInjected = true;
 
   let charactersById = {};

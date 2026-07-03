@@ -30,7 +30,7 @@
   }
 
   function getMeta(name) {
-    return db.novelMeta[name] || { url: '', chapter: '' };
+    return db.novelMeta[name] || { url: '', chapter: '', note: '' };
   }
 
   function charCountFor(novel) { return db.characters.filter(c => c.novel === novel).length; }
@@ -49,12 +49,16 @@
         const meta = getMeta(n);
         return `
         <div class="cl-novel-row" data-novel="${escapeHtml(n)}">
-          <span class="cl-novel-name">${db.activeNovel === n ? '<span class="cl-active-dot"></span>' : ''}${escapeHtml(n)}</span>
-          <span class="cl-novel-meta">
+          <div class="cl-novel-top">
+            ${db.activeNovel === n ? '<span class="cl-active-dot"></span>' : ''}
+            <span class="cl-novel-name" title="${escapeHtml(n)}">${escapeHtml(n)}</span>
+          </div>
+          <div class="cl-novel-bottom">
             ${meta.chapter ? `<span class="cl-novel-chapter">Ch. ${escapeHtml(meta.chapter)}</span>` : ''}
             <span class="cl-novel-count">${charCountFor(n)} character${charCountFor(n) === 1 ? '' : 's'}</span>
             ${meta.url ? `<button class="cl-row-link-btn" data-action="quick-open" data-url="${escapeHtml(meta.url)}" title="Open saved link">🔗</button>` : ''}
-          </span>
+          </div>
+          ${meta.note ? `<div class="cl-novel-note">${escapeHtml(meta.note)}</div>` : ''}
         </div>`;
       }).join('');
       listEl.querySelectorAll('.cl-novel-row').forEach(row => {
@@ -366,6 +370,29 @@
       document.getElementById('add-form').hidden = true;
       save(() => renderCharacterList(document.getElementById('cl-search').value));
     });
+
+    document.getElementById('rename-novel-btn').addEventListener('click', () => {
+      closeMenu();
+      const newName = prompt('Rename novel:', db.activeNovel);
+      if (!newName || newName.trim() === db.activeNovel) return;
+      const trimmed = newName.trim();
+      if (db.novels.includes(trimmed)) {
+        alert('A novel with that name already exists.');
+        return;
+      }
+      const old = db.activeNovel;
+      db.novels = db.novels.map(n => n === old ? trimmed : n);
+      db.characters.forEach(c => { if (c.novel === old) c.novel = trimmed; });
+      if (db.novelMeta[old]) {
+        db.novelMeta[trimmed] = db.novelMeta[old];
+        delete db.novelMeta[old];
+      }
+      db.activeNovel = trimmed;
+      save(() => {
+        document.getElementById('novel-title').textContent = trimmed;
+      });
+    });
+
 
     document.getElementById('scan-toggle-btn').addEventListener('click', () => {
       closeMenu();

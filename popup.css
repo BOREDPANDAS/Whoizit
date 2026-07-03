@@ -90,15 +90,22 @@ header h1 {
 .cl-list-header-row { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 4px; }
 
 .cl-novel-row {
-  display: flex; justify-content: space-between; align-items: center;
+  display: flex; flex-direction: column; gap: 4px;
   background: #1C2128; border: 1px solid rgba(232,230,222,0.1);
   border-radius: 8px; padding: 9px 11px; cursor: pointer; flex: 0 0 auto;
 }
 .cl-novel-row:hover { border-color: rgba(111,162,135,0.4); }
-.cl-novel-row .cl-novel-name { font-family: Georgia, serif; font-size: 13.5px; color: #ECE6D8; }
-.cl-novel-row .cl-novel-meta { display: flex; align-items: center; gap: 8px; }
+.cl-novel-top { display: flex; align-items: flex-start; gap: 6px; }
+.cl-novel-row .cl-novel-name { 
+  font-family: Georgia, serif; font-size: 13.5px; color: #ECE6D8; 
+  flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.cl-novel-bottom { display: flex; align-items: center; gap: 8px; }
 .cl-novel-row .cl-novel-count { font-size: 11px; color: #8C92A0; }
 .cl-novel-row .cl-novel-chapter { font-size: 10.5px; color: #6FA287; font-family: ui-monospace, monospace; }
+.cl-novel-note {
+  font-size: 11px; color: #8C92A0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
 .cl-row-link-btn {
   background: none; border: none; color: #8C92A0; font-size: 13px; cursor: pointer;
   padding: 2px 4px; line-height: 1;
