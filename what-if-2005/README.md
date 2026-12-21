@@ -106,7 +106,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Jan 2007** jormungan.net goes multi-game: RF Online and Seal Online sections (item DB, price tracker, escrow), each with a game lead recruited from Kaskus. Lineage II on hold (mostly private servers in Indonesia). MVP share 37.9% (4,229 kills), no card (34.5%).
 
-**Current position: end of January 2007.**
+- **Feb 1, 2007** BUMI Wave 3: 85,000 shares @ ~Rp 1,000. New rule: put monthly cash into BUMI until it hits Rp 5,000.
+- **Feb 2007** "Jormungan Grand Bazaar" event on jormungan.net: 7 days, event prices (-15%) labeled so the reference price stays. 70% of the MVP stockpile sold. MVP share 38.1% (3,843 kills), no card (31.9%).
+
+**Current position: end of February 2007.**
 
 ---
 

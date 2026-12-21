@@ -50,6 +50,32 @@ All amounts in rupiah. "Tins" = cash at home.
 | Jan 2007 | jormungan.net (Tommy 80%) | +2.72M | 91.27M |
 | Jan 2007 | Multi-game expansion setup | -3.00M | 88.27M |
 
+| Feb 1, 2007 | BUMI Wave 3 (85,000 @ ~1,000) | -85.00M | 3.27M |
+| Feb 2007 | Melati (Tommy 80%) - Mom | +84.74M | 88.01M |
+| Feb 2007 | Kenanga | +3.16M | 91.17M |
+| Feb 2007 | jormungan.net (Tommy 80%) | +7.60M | 98.77M |
+
+## February 2007 report
+- MVP kills 3,843 (38.1%), card chance 31.9% → no card
+- Grand Bazaar: 70% of 74.95M stockpile sold at -15% → 44.60M. Stockpile left ~42.66M market
+- Forging x1.30 = 9.23M; event cost 2M
+- Site: volume ~460M (RO 280M, RF+Seal 180M) → fees 13.8M + ads 1.2M - costs 5.5M = 9.5M
+
+## BUMI DCA rule
+Buy with monthly cash until BUMI reaches Rp 5,000. Then stop and hold. Sell May–early June 2008.
+Position after Wave 3: 371,500 shares, cost 340.16M.
+
+## Net worth (end of February 2007): ~644.1M
+| Asset | Value |
+|---|---|
+| Tins | 98.77M |
+| BUMI (371,500 @ ~1,050 est.) | 390.08M |
+| BCA | 27.00M |
+| Melati stake | 63.30M |
+| Kenanga stake | 35.63M |
+| MVP stockpile (half) | 21.33M |
+| Website etc. | 8.00M |
+
 ## January 2007 report
 - MVP kills 4,229 (37.9%), card chance 34.5% → no card
 - Loot 63.44M, sold 41.23M; stockpile ~74.95M market (needs a sales push)
