@@ -1,0 +1,68 @@
+# Tommy's Ledger
+
+All amounts in rupiah. "Tins" = cash at home.
+
+## Master cash ledger
+
+| When | Event | Change | Balance |
+|---|---|---|---|
+| Mar–Aug 2005 | Solo farming + USD trade (+744K) | | 5.02M |
+| Sep–Oct 2005 | Team build phase | | 6.30M |
+| Nov 2005 | Farm house month 1 | +4.46M | 10.76M |
+| Dec 2005 | MVP month | +8.64M | 19.40M |
+| Dec 31, 2005 | Mistress Card sold to Fenrir | +20.00M | 39.40M |
+| Jan 2, 2006 | Bought Warnet Melati (33M, son's discount) | -33.00M | 6.40M |
+| Jan 2006 | Month profit | +6.90M | 13.30M |
+| Feb 2006 | After PC upgrades | +3.70M | 17.00M |
+| Mar 2006 | Full farm house (recalculated) | +9.46M | 26.46M |
+| Apr 2006 | Fenrir exclusive | +12.10M | 38.56M |
+| Apr 15, 2006 | Kenanga investment | -12.00M | 26.56M |
+| May 2006 | Stocks batch 1 / month profit | -13.00M / +11.60M | 25.16M |
+| Jun 3, 2006 | BCA opening deposit | -2.00M | 23.16M |
+| Jun 2006 | Stocks batch 2 | -13.56M | 9.60M |
+| Jun 2006 | PCs, power, AC / profit / BCA | -14.10M / +21.78M / -10.00M | 7.28M |
+| Jul 2006 | 4 PCs / profit / BCA | -13.20M / +25.64M / -10.00M | 9.72M |
+
+## Net worth (end of July 2006): ~129.4M
+
+| Asset | Value |
+|---|---|
+| Tins | 9.72M |
+| BCA (Mom as guardian) | 22.00M |
+| Stocks (est. index ~1,350) | 28.02M |
+| Melati stake + upgrades (at cost) | 53.70M |
+| Kenanga stake (at cost + reinvested) | 16.00M |
+
+## Ownership
+- **Warnet Melati:** Tommy 80% / Jaka 20% (legally in Jaka's name; private agreement)
+- **Warnet Kenanga:** Tommy 67% (12M) / Jaka 33% (6M)
+- **Farm house profit:** Tommy 80% / Jaka 20%
+
+## Stocks (via Jaka's account)
+| Batch | Date | Index | Amount |
+|---|---|---|---|
+| 1 | May 22–23, 2006 | ~1,323 | 13.00M |
+| 2 | Jun 8, 2006 | ~1,241 | 13.56M |
+
+## Payroll (from Jun 2006, +100K every 3 months)
+| Group | Count | Pay/month |
+|---|---|---|
+| Strike team | 4 | 300K |
+| Scouts | 6 | 200K |
+| Materials | 8 | 200K |
+| Night adults | 6 | 900K |
+| (more hired in Jul for 20 PCs) | ~14 | varies |
+
+To Mom: 1.0M/month + catering contract (9K/meal, ~30–42 meals/day).
+
+## Farm house model (per month, 12 PCs baseline, Apr 2006 + fixes)
+| Revenue | |
+|---|---|
+| Normal cards (378 × ~35K) | 13.23M |
+| Base gear (~300 × ~30K) | 9.00M |
+| Loot + zeny | 8.00M |
+| MVP loot (Fenrir) | 6.90M |
+| Forging (Fenrir +15%) | 7.10M |
+| **Total** | **44.23M** |
+
+One added farm PC ≈ +3.13M revenue, −1.23M costs → ~+1.9M/month (payback < 2 months).

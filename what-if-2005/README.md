@@ -1,0 +1,95 @@
+# Back to 2005 (with Claude in My Head)
+
+An interactive what-if story. Tommy wakes up in Jakarta on **March 14, 2005**, ten years old again, with Claude living in his head.
+
+---
+
+## Game rules
+
+- **Style:** Korean regression web novel. Short punchy lines, system/status boxes, all dialogue in English.
+- **"GM"** = out-of-character talk with the game master.
+- **Claude's role:** Tommy's loyal partner. Supportive, calm, strategic. No judging. Raises risks only when they matter to the plan.
+- **The cheat:** Claude can fully help (math, memory of future events, the olympiad).
+- **Monthly ledger:** every month ends with a full ledger (income, costs, cash, net worth).
+- **Realistic RO math:**
+  - Normal and MVP cards drop at 1 in 10,000 (0.01%)
+  - One-shot kill (~1 sec) + Creamy card teleport = **5–7 sec per kill** (~600 kills/hr)
+  - RO's Indonesian player base is huge, so the farm house doesn't flood the market. The limit is how fast you can sell.
+  - Refining breaks gear, so demand for gear never stops
+  - MVP cards are a jackpot/showpiece; MVPs are the source of fame
+- **Real history:** Claude's "future knowledge" uses real events (Aug 2005 rupiah drop, Oct 2005 fuel hike, May–June 2006 stock crash).
+
+---
+
+## Characters
+
+| Name | Role |
+|---|---|
+| **Tommy** (`king_ro`) | 10 years old in 2005. Single-mom household in a small house in Jakarta. One little sister, one little brother, three older step siblings. Goal: live fully, get rich, take care of the family. Blacksmith, Rank 1. |
+| **Claude** | The voice in Tommy's head. Knows everything up to 2026. Loyal partner. |
+| **Mom** | Knows about the farm (since Apr 2006). Runs the catering for the workers. Guardian on Tommy's BCA account. Rules: grades stay up, home by 9 PM, no more secrets. |
+| **Jaka** (Bang Jaka) | 34, son of the original warnet owner. Tommy's partner and the "adult face" (bank, money changer, brokerage account). Loyal and honest. His father is finally proud of him. |
+| **Reza** | 22, university student, leader of guild **Fenrir**. Exclusive trade partner. His father imports PC parts (distributor prices). |
+| **Anto, Gilang** | Jaka's old friends, run the night shift. |
+
+### Guild: Jormungan 🐍
+Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina).
+
+| Member | Class | Job |
+|---|---|---|
+| Dimas (16) | Monk | Asura Strike |
+| Rina (15) | Priest | Lex Aeterna |
+| Bayu (17) | Knight | Provoke, pull MVPs |
+| Fajar (14) | Rogue | Strip contesters |
+| Tommy | Blacksmith | Buffs, forging, selling |
+
+- **Signature combo:** Lex Aeterna + Asura Strike one-shots MVPs/minis under ~250K HP
+- **Scouts:** teleport around MVP maps with Creamy cards and report coordinates
+- **Materials division:** ores, Star Crumbs, elemental stones, gear, cards
+
+---
+
+## Timeline
+
+### 2005
+- **Mar 14** Tommy wakes up in 2005.
+- **Mar–Apr** Warnet visits, Kaskus account `king_ro`. Cleans Bang Jaka's warnet in exchange for free hours. Hunter, farming Sohee (Mufflers) then Sting.
+- **May** First full month of farming.
+- **Jun–Jul** School holiday grind. Pays for hours instead of cleaning, gives Jaka a carton of cigarettes as thanks, gets PC #7 + member price.
+- **Jul 30** Converts savings to USD at ~Rp 9,820.
+- **Aug 30** Sells USD at ~Rp 11,550 during the rupiah panic.
+- **Sep** Jaka tells Mom Tommy does "PC repair" for a monthly wage. Jaka's father wants to sell the warnet by year-end.
+- **Sep–Oct** Team recruited by Jaka. Build phase. First paychecks.
+- **Oct 1** Fuel price hike.
+- **Nov 1** Guild **Jormungan** founded. Mini-boss farming.
+- **Nov 28** Rival guild Fenrir appears.
+- **Dec** MVP hunting with the scout network. First MVP: Moonlight Flower in Payon Cave.
+- **Dec 29** **Mistress Card** drops (a 0.18% miracle).
+- **Dec 31** Mistress Card sold to Reza (Fenrir). Trade alliance formed.
+
+### 2006
+- **Jan 2** Jaka buys **Warnet Melati** with Tommy's money. Private agreement: Tommy 80% / Jaka 20%.
+- **Feb** Warnet upgraded (RAM + GPU). Materials division. Blacksmith Rank 7.
+- **Mar** Melati becomes a **24/7 private farm house**. Shift system. **Rank 1 Blacksmith** (Mar 30).
+- **Apr** Six guilds want Jormungan as supplier. **Exclusive deal with Fenrir at +15%**. Reza offers distributor-price PC parts.
+- **Apr 15** Tommy invests in a second location. Jaka joins with his own savings. Jaka opens a brokerage account.
+- **Apr 30** Tommy tells Mom about the farm. Wage to Mom raised.
+- **May 13** **Warnet Kenanga** opens (6 PCs, public game center).
+- **May 22** First stock buy during the crash.
+- **Jun 3** BCA account opened (Mom as guardian). Raise policy: +Rp 100K every 3 months.
+- **Jun** 2 more farm PCs, power upgrade, 2 ACs, Mom's catering starts.
+- **Jun 8** Second stock buy at the bottom.
+- **Jul** Melati expanding to 20 PCs.
+- **Aug 12** District Math Olympiad.
+- **Aug 19** **1st place.** Junior high scholarship. Invited to the 2007 provincial olympiad.
+
+**Current position: August 20, 2006.**
+
+---
+
+## Open threads
+- 🌐 Tommy's secret internet plan (unrevealed since chapter 18)
+- 🔮 Post-RO future (golden years ~2004–2007; Point Blank era ~2009)
+- 📈 Stock holdings, plan to exit before the 2008 crash
+- 🪙 Bitcoin (2009–2010)
+- 👩 Mom doesn't yet know: full savings, warnet ownership, stocks, Claude
