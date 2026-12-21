@@ -124,7 +124,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jun 2007** 🎰 **JACKPOT: Drake Card** (MVP 39.4%, 4,252 kills, 34.6% chance).
 - **Jun 2007** Farming game project starts (Prime). Target launch early 2008, more than a year before the farming boom.
 
-**Current position: end of June 2007.**
+- **Jul 2007** Drake Card auctioned publicly on jormungan.net for publicity. Reza agrees on one condition: the next MVP card goes to Fenrir first. Bidding war: Valhalla's GM_Odin wins at Rp 31.5M over Fenrir. ~8,000 new site registrations during auction week.
+
+**Current position: early July 2007.**
 
 ---
 

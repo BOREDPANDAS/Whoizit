@@ -69,6 +69,11 @@ All amounts in rupiah. "Tins" = cash at home.
 | Jun 1, 2007 | BUMI Wave 7 (40,000 @ ~2,000) | -80.00M | 0.43M |
 | Jun 2007 | Melati 75.65 / Kenanga 3.16 / site 12.0 / Prime net 50.07 | +140.88M | 141.31M |
 
+| Jul 2007 | Drake Card auction 31.5M (3% fee to site; Melati 80/20) | +25.20M | 166.51M |
+
+## Promise to Fenrir
+Next MVP card: offered to Reza first at buyout price.
+
 ## June 2007 report
 - 🎰 MVP 4,252 kills (39.4%), chance 34.6% → **DRAKE CARD** (unsold, est. ~25M)
 - Forging x1.50 (cap) = 10.65M. Melati net 98.31M (Jaka 19.66M)
