@@ -142,7 +142,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jan 2008** Global market scare. BUMI dips, Jaka panics, Tommy holds.
 - **Feb 2008** 🚀 **Harvest Village launches** (world + Desa Panen). ~32K daily farmers in the first month, cross-promoted from Prime Poker (~203K daily players).
 
-**Current position: end of February 2008. Cash in tins ~Rp 1.0B.**
+- **Mar 2008** Mining plan: buy a 3-floor ruko near Melati (~Rp 950M) as Prime HQ now and Bitcoin mining farm later. Phases: CPU mining Jan 2009 → GPU rigs mid/late 2010 → ASIC machines 2013. Jaka runs the operation for **15%** of the mining business.
+
+**Current position: March 2008.**
 
 ---
 
