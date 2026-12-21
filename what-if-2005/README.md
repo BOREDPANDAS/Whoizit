@@ -18,7 +18,8 @@ An interactive what-if story. Tommy wakes up in Jakarta on **March 14, 2005**, t
   - Refining breaks gear, so demand for gear never stops
   - MVP cards are a jackpot/showpiece; MVPs are the source of fame
   - MVPs respawn ~hourly; ~15 MVP types in reach; Jormungan takes 30–40% of server MVP kills
-  - MVP regular loot ~15K avg/kill; ~50% sells each month (market depth), the rest is stockpiled
+  - MVP regular loot ~15K avg/kill. From Mar 2007: ~100% sells each month (a 20–30 person team can't saturate a market of hundreds of thousands of players; jormungan.net solved distribution). Old stockpile sold off in Mar 2007
+  - Zeny cash-out cap raised by +6M/month for the same reason
   - Fame multiplier on forging: +5%/month, cap 1.5x. RO popularity: 2006 = 1.0, 2007 ~0.9, 2008 ~0.75
   - GM rolls MVP card jackpots every month (1/10,000 per kill)
 - **Real history:** Claude's "future knowledge" uses real events (Aug 2005 rupiah drop, Oct 2005 fuel hike, May–June 2006 stock crash).
