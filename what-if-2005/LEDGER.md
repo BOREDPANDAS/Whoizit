@@ -77,6 +77,34 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## Aug 2007 – Feb 2008 (monthly, Tommy's share)
+| Month | BUMI buy | MVP cards | Melati | Site | Prime | Total | Tins |
+|---|---|---|---|---|---|---|---|
+| Aug 07 | 50,000 @ 2,800 (140.0M) | Samurai Specter | 92.31 | 13.61 | 36.02 | 145.10 | 146.01 |
+| Sep 07 | 48,500 @ 3,000 (145.5M) | – | 60.00 | 14.54 | 49.45 | 127.16 | 127.66 |
+| Oct 07 | 35,000 @ 3,600 (126.0M) | Samurai Specter | 83.04 | 15.20 | 65.81 | 167.20 | 168.86 |
+| Nov 07 | 36,500 @ 4,600 (167.9M) | Tao Gunka | 84.64 | 16.48 | 85.68 | 189.96 | 190.92 |
+| Dec 07 | stop (>5,000) | Eddga, Hatii | 93.79 | 17.88 | 109.76 | 224.60 | 415.52 |
+| Jan 08 | – | Moonlight Flower | 67.76 | 19.94 | 136.07 | 226.93 | 642.45 |
+| Feb 08 | – | – | 49.67 | 21.58 | 285.68 | 360.09 | 1,002.53 |
+(Melati = Tommy 80% incl. cards, minus Mom 3M. Total also includes Kenanga 3.16M/mo.)
+
+Prime (model roll): Poker DAU 132K → 203K; Harvest Village 32K daily farmers in launch month.
+
+## BUMI final position
+849,500 shares · cost Rp 1,432.59M · avg ~Rp 1,686. Plan: sell May – early June 2008.
+
+## Net worth (end of February 2008): ~6.68 BILLION
+| Asset | Value |
+|---|---|
+| Tins | 1,002.53M |
+| BUMI (849,500 @ ~6,500 est.) | 5,521.75M |
+| BCA | 27.00M |
+| Melati stake | 63.30M |
+| Kenanga stake | 35.63M |
+| Website etc. | 8.00M |
+| Prime (cost basis) | 23.10M |
+
 ## July 2007 report
 - 🎰 MVP 4,384 kills (39.3%), chance 35.5% → **MAYA CARD** → Reza at 27M (fee 0.81M)
 - Melati net 100.29M (Jaka 20.06M). Site volume ~700M → 16.4M net

@@ -136,7 +136,13 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Aug 2007** Harvest Village design locked: generic countryside for the world, Desa Panen (kampung theme) for Indonesia. Launch Feb 2008. Future-farm-game features added (order board, crop mastery, collections, crafting, roadside shop, neighborhood co-ops, seasonal events). Cross-promotion inside Prime Poker approved.
 
-**Current position: August 2007.**
+- **Aug–Nov 2007** BUMI Waves 9–12 (50,000 @ 2,800; 48,500 @ 3,000; 35,000 @ 3,600; 36,500 @ 4,600). BUMI passes Rp 5,000 in late Nov → buying stops. Total 849,500 shares, cost Rp 1.43B.
+- **Aug 2007 – Jan 2008** MVP cards: Samurai Specter (Aug), Samurai Specter (Oct), Tao Gunka (Nov), Eddga + Hatii (Dec), Moonlight Flower (Jan). Sold via Fenrir first pick / jormungan.net.
+- **Sep 2007 onward** RO popularity starts slipping (0.96 → 0.83 by Feb 2008).
+- **Jan 2008** Global market scare. BUMI dips, Jaka panics, Tommy holds.
+- **Feb 2008** 🚀 **Harvest Village launches** (world + Desa Panen). ~32K daily farmers in the first month, cross-promoted from Prime Poker (~203K daily players).
+
+**Current position: end of February 2008. Cash in tins ~Rp 1.0B.**
 
 ---
 
