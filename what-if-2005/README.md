@@ -152,7 +152,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jun 2008** Rp 7.5B converted to US dollars at ~9,250 (~$810,800), waiting for the rupiah to hit ~12,000 in Nov 2008.
 - **Jun 2008** App Store prep: 3 MacBooks, 3 iPhones (grey market), Apple developer account under the CV.
 
-**Current position: end of June 2008.**
+- **Jul 2008** Farm house pivots to multi-game: RO + RF Online + Seal Online + MapleStory. Tommy writes the strategies; Yoga (RF) and Sari (Seal) train the farmers.
+- **Jul 2008** App Store project: a poker roguelike deckbuilder (score poker hands, collect wild "joker" cards that bend the rules, beat escalating blinds). Original name/art. Day-one target: July 10.
+
+**Current position: early July 2008.**
 
 ---
 
