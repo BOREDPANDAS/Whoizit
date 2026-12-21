@@ -33,7 +33,7 @@ An interactive what-if story. Tommy wakes up in Jakarta on **March 14, 2005**, t
 |---|---|
 | **Tommy** (`king_ro`) | 10 years old in 2005. Single-mom household in a small house in Jakarta. One little sister, one little brother, three older step siblings. Goal: live fully, get rich, take care of the family. Blacksmith, Rank 1. |
 | **Claude** | The voice in Tommy's head. Knows everything up to 2026. Loyal partner. |
-| **Mom** | Knows about the farm (since Apr 2006). Runs the catering for the workers. Guardian on Tommy's BCA account. Rules: grades stay up, home by 9 PM, no more secrets. |
+| **Mom** | Knows about the farm (Apr 2006) and Prime (Mar 2008). Quit her job; runs a catering business. Owns the Prime HQ building on paper. Gets 20% of Prime's net. Guardian on Tommy's BCA account. Rules: grades stay up, home by 9 PM, no more secrets. |
 | **Jaka** (Bang Jaka) | 34, son of the original warnet owner. Tommy's partner and the "adult face" (bank, money changer, brokerage account). Loyal and honest. His father is finally proud of him. |
 | **Reza** | 22, university student, leader of guild **Fenrir**. Exclusive trade partner. His father imports PC parts (distributor prices). |
 | **Anto, Gilang** | Jaka's old friends, run the night shift. |
@@ -144,7 +144,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Mar 2008** Mining plan: buy a 3-floor ruko near Melati (~Rp 950M) as Prime HQ now and Bitcoin mining farm later. Phases: CPU mining Jan 2009 → GPU rigs mid/late 2010 → ASIC machines 2013. Jaka runs the operation for **15%** of the mining business.
 
-**Current position: March 2008.**
+- **Mar 2008** Tommy tells Mom about Prime (Prime Poker + Harvest Village). From March, **20% of Prime's net goes to Mom's own account**. Mom quits her job and runs the catering as a business with hired cooks.
+- **Apr 2008** The ruko is bought **in Mom's name** (~Rp 950M). Becomes Prime HQ (floors 1–2) and the future mining floor (3). 2009 mining target: ~10% of the network (default).
+
+**Current position: April 2008.**
 
 ---
 

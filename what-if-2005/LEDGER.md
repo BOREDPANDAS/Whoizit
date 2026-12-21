@@ -77,6 +77,10 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## From March 2008
+- 20% of Prime's net → Mom's account (on top of her 3M monthly)
+- Ruko bought in Mom's name: ~Rp 950M (April 2008, from tins)
+
 ## Aug 2007 – Feb 2008 (monthly, Tommy's share)
 | Month | BUMI buy | MVP cards | Melati | Site | Prime | Total | Tins |
 |---|---|---|---|---|---|---|---|
