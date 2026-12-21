@@ -155,7 +155,11 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jul 2008** Farm house pivots to multi-game: RO + RF Online + Seal Online + MapleStory. Tommy writes the strategies; Yoga (RF) and Sari (Seal) train the farmers.
 - **Jul 2008** App Store project: a poker roguelike deckbuilder (score poker hands, collect wild "joker" cards that bend the rules, beat escalating blinds). Original name/art. Day-one target: July 10.
 
-**Current position: early July 2008.**
+- **Jul 2008** App Store game named **Poker Frenzy** ($2.99). RF Online HQ on floor 3 (12 PCs: 2 trappers, 2 guards, 4 Calliana party, 4 boss party; goal: become Dewan). Seal + MapleStory on Claude's draft plans.
+- **Jul 2008** Family house plan: gated, safe, flood-free area expected to appreciate, ~Rp 2.1B, in Mom's name; Mom chips in from her own share.
+- **2008 investment plan:** USD → sell at ~12,000 (Nov); buy Indonesian blue chips at the Oct 28 bottom; buy gold near the 2008 low; Bitcoin mining Jan 2009.
+
+**Current position: July 2008.**
 
 ---
 
