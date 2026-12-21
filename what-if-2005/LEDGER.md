@@ -23,6 +23,20 @@ All amounts in rupiah. "Tins" = cash at home.
 | Jun 2006 | PCs, power, AC / profit / BCA | -14.10M / +21.78M / -10.00M | 7.28M |
 | Jul 2006 | 4 PCs / profit / BCA | -13.20M / +25.64M / -10.00M | 9.72M |
 
+| Aug 2006 | Month profit (Melati 20 PCs) | +29.26M | 29.38M |
+| Aug 2006 | Kenanga expansion + food corner (Tommy 67%) | -19.63M | 9.75M |
+| Aug 2006 | BCA deposit | -5.00M | 4.75M |
+
+## Net worth (end of August 2006): ~160.6M
+
+| Asset | Value |
+|---|---|
+| Tins | 4.75M |
+| BCA (Mom as guardian) | 27.00M |
+| Stocks (est. index ~1,440) | 29.88M |
+| Melati stake + upgrades (at cost) | 63.30M |
+| Kenanga stake (at cost + reinvested) | 35.63M |
+
 ## Net worth (end of July 2006): ~129.4M
 
 | Asset | Value |
@@ -34,6 +48,7 @@ All amounts in rupiah. "Tins" = cash at home.
 | Kenanga stake (at cost + reinvested) | 16.00M |
 
 ## Ownership
+- **Kenanga food corner:** Mom 40% / remaining 60% split Tommy 67% : Jaka 33%
 - **Warnet Melati:** Tommy 80% / Jaka 20% (legally in Jaka's name; private agreement)
 - **Warnet Kenanga:** Tommy 67% (12M) / Jaka 33% (6M)
 - **Farm house profit:** Tommy 80% / Jaka 20%

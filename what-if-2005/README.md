@@ -83,7 +83,11 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Aug 12** District Math Olympiad.
 - **Aug 19** **1st place.** Junior high scholarship. Invited to the 2007 provincial olympiad.
 
-**Current position: August 20, 2006.**
+- **Aug 21** Plan: expand Kenanga to 12 PCs + food corner (Jaka 33% co-invests).
+- **Sep 1** Kenanga reopens with 12 PCs and a snack/coffee/food corner.
+- **Sep** Mom becomes a 40% partner in the food corner (sweat equity, supplies rice boxes + gorengan).
+
+**Current position: early September 2006.**
 
 ---
 
