@@ -114,7 +114,12 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Mar 4** Family day at Ragunan Zoo with Mom, siblings, and all three step siblings. Promise: every Sunday is family day.
 - **Mar 2007** **Prime** game studio founded (under Jaka's CV). Team: Adit, Bimo, Laras (Reza's university friends, programmers), Rina (art). Plan: Prime Poker (play money, no cash-out; ads + cosmetics) for Facebook Platform day (May 24, 2007), then a farming game early 2008. MVP stockpile fully sold. MVP share 31.6% (3,531 kills), no card (29.8%).
 
-**Current position: end of March 2007.**
+- **Apr 1** BUMI Wave 5: 71,000 @ ~1,300. April: Prime Poker polished, load-tested. MVP 35.2% (3,798), no card.
+- **May 1** BUMI Wave 6: 47,500 @ ~1,600.
+- **May 24, 2007** Facebook Platform opens. **Prime Poker** goes live the same day. ~62,000 installs by May 31; ~45% come back the next day. MVP 36.0% (4,016), no card.
+- **End of May 2007** Net worth passes **Rp 1.2 billion**. BUMI position alone passes Rp 1 billion (est.).
+
+**Current position: end of May 2007.**
 
 ---
 

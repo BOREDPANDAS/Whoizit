@@ -61,6 +61,31 @@ All amounts in rupiah. "Tins" = cash at home.
 | Mar 2007 | jormungan.net (Tommy 80%) | +8.56M | 112.43M |
 | Mar 2007 | Prime: monthly 6.5M + setup 13.1M | -19.60M | 92.83M |
 
+| Apr 1, 2007 | BUMI Wave 5 (71,000 @ ~1,300) | -92.30M | 0.53M |
+| Apr 2007 | Melati 72.63 - Mom 3 / Kenanga 3.16 / site 9.84 / Prime -6.5 | +76.13M | 76.66M |
+| May 1, 2007 | BUMI Wave 6 (47,500 @ ~1,600) | -76.00M | 0.66M |
+| May 2007 | Melati 72.53 / Kenanga 3.16 / site 10.88 / Prime -9.5 +2.7 ads | +79.77M | 80.43M |
+
+## April 2007 report
+- MVP 3,798 kills (35.2%), card chance 31.6% → no card. Loot 56.97M. Forging x1.40 = 9.94M
+- Melati net 90.79M (Jaka 18.16M). Site volume ~550M → 12.3M net
+
+## May 2007 report
+- MVP 4,016 kills (36.0%), card chance 33.1% → no card. Loot 60.24M. Forging x1.45 = 10.29M
+- Melati net 94.42M (Jaka 18.88M). Site volume ~600M → 13.6M net
+- Prime Poker launch (May 24): ~62K installs, ads ~2.7M (1 week). Extra launch servers 3M
+
+## Net worth (end of May 2007): ~1.23 BILLION
+| Asset | Value |
+|---|---|
+| Tins | 80.43M |
+| BUMI (575,500 @ ~1,750 est.) | 1,007.13M |
+| BCA | 27.00M |
+| Melati stake | 63.30M |
+| Kenanga stake | 35.63M |
+| Website etc. | 8.00M |
+| Prime (cost) | 13.10M |
+
 ## March 2007 report
 - MVP kills 3,531 (31.6%), card chance 29.8% → no card
 - MVP loot 100% sold: 52.97M. Old stockpile sold: 42.66M. Zeny +6M. Forging x1.35 = 9.59M
