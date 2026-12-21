@@ -97,7 +97,12 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Nov 1** **jormungan.net** launches: RO portal + escrow marketplace (3% fee). "Jormungan Official" verified section; Jormungan prices become the server's reference. Reza agrees: Fenrir gets a 48h first-pick window, then items go public. MVP share 38.8% (4,192 kills), no MVP card (34% chance, third dry month).
 
-**Current position: end of November 2006.**
+- **Dec** Tommy tells Jaka about BUMI (without revealing the expected return). Jaka invests Rp 40M of his own. Written agreement updated to list Tommy's shares held in Jaka's account.
+- **Dec 4** BUMI Wave 1: all tins cash + sold blue chips → 210,500 shares @ ~Rp 880.
+- **Dec** 🎰 **JACKPOT: Osiris Card** (MVP kills 4,143, 37.1% share, 33.9% chance).
+- **Jan 3, 2007** BUMI Wave 2: December profit → 76,000 shares @ ~Rp 920. Total 286,500 shares. Plan: sell May–early June 2008.
+
+**Current position: January 2007. Osiris Card unsold (decision pending).**
 
 ---
 

@@ -38,6 +38,38 @@ All amounts in rupiah. "Tins" = cash at home.
 | Nov 2006 | Kenanga | +3.16M | 151.44M |
 | Nov 2006 | jormungan.net (Tommy 80%) | +0.72M | 152.16M |
 
+| Dec 4, 2006 | BUMI Wave 1 (tins 150M + blue chips sold 35.28M) | -150.00M | 2.16M |
+| Dec 2006 | Melati (Tommy 80%) - Mom | +64.44M | 66.60M |
+| Dec 2006 | Kenanga | +3.16M | 69.76M |
+| Dec 2006 | jormungan.net (Tommy 80%) | +2.56M | 72.32M |
+| Jan 3, 2007 | BUMI Wave 2 | -69.92M | 2.40M |
+
+## December 2006 report
+- 🎰 MVP kills 4,143 (37.1%), card chance 33.9% → **OSIRIS CARD** (unsold, est. ~20M)
+- Loot 62.15M, sold 40.39M, unsold 21.75M; stockpile ~67.75M market
+- Forging x1.20 = 8.52M
+- jormungan.net: volume ~150M, fees 4.5M + ads 0.5M - costs 1.8M = 3.2M net
+
+## BUMI position (held in Jaka's account, written agreement)
+| Wave | Date | Price | Shares | Cost |
+|---|---|---|---|---|
+| 1 | Dec 4, 2006 | ~880 | 210,500 | 185.24M |
+| 2 | Jan 3, 2007 | ~920 | 76,000 | 69.92M |
+| **Total** | | | **286,500** | **255.16M** |
+Target sell: May–early June 2008 (~Rp 8,000 → ~2.29B). Jaka: Rp 40M of his own, separate.
+
+## Net worth (end of December 2006): ~446.6M
+| Asset | Value |
+|---|---|
+| Tins | 72.32M |
+| BUMI (210,500 @ ~900) | 189.45M |
+| BCA | 27.00M |
+| Melati stake | 63.30M |
+| Kenanga stake | 35.63M |
+| MVP stockpile (half) | 33.90M |
+| Osiris Card (est.) | 20.00M |
+| Website + CV | 5.00M |
+
 ## November 2006 report
 - MVP kills 4,192 (38.8%), card chance 34.2% → **no card**
 - Loot 62.88M, sold 40.87M (site raised sell-through to 65%); stockpile sold via site 15M; stockpile now ~61M market
