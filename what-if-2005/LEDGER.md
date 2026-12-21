@@ -77,6 +77,22 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## August 2008
+| Item | Rp millions |
+|---|---|
+| Melati net 109.08 (RF 32.64 + jackpot 45) → Tommy 80% − Mom 3M | 84.26 |
+| Kenanga + site | 25.66 |
+| Prime: Facebook games (July × 1.135) | 1,306.21 |
+| Prime: Poker Frenzy (71,931 copies) | 1,392.60 |
+| Prime: app team/marketing | −12.00 |
+| Prime total 2,686.81 → Mom 20% (537.36) / Tommy 80% | 2,149.45 |
+| **Total to Tommy** | **2,259.37** |
+| House (Tommy's part; Mom 300M) | −1,800.00 |
+| Moving + furniture | −150.00 |
+| **Rupiah cash end of August** | **2,733.72** |
+
+Net worth ≈ Rp 10.4B (excl. Prime's value; house ~2.1B in Mom's name). Mom's own savings ≈ Rp 1.06B after August.
+
 ## July 2008
 | Item | Rp millions |
 |---|---|

@@ -163,7 +163,11 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jul 2008** RF floor 3 running: trappers + guards hold the Calliana spot; first boss elemental jackpot (~Rp 30M). Prime Facebook games: Poker ~364K daily, Harvest Village ~147K daily.
 - **Jul 2008** House hunt in Rawamangun with Mom: a flood-free gated-cluster house found; purchase end of August. Investment split approved.
 
-**Current position: end of July 2008.**
+- **Aug 2008** Family moves into the Rawamangun house (Mom's name). Poker Frenzy's big update → ~72K copies in August. RF boss jackpot ~Rp 45M. Prime: Poker ~402K daily, Harvest Village ~180K daily.
+- **Aug 19, 2008** Facebook's Platform Partnerships team emails Prime: Harvest Village has some of the best retention of any new app, grown without spam. Invitation to California.
+- **Sep 2008** Laras (product/tech) and Reza (business) go to Facebook in Palo Alto, suited and trained by Tommy. Tommy stays hidden ("our founder prefers privacy"). Result: **partnership**: featured placement, Great Apps program, early notice of Platform changes, and a joint push for Facebook's growth in Indonesia using Desa Panen. No exclusivity, no equity given.
+
+**Current position: September 2008.**
 
 ---
 
