@@ -134,7 +134,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jul 2007** 🎰 **JACKPOT: Maya Card** (MVP 39.3%, 4,384 kills, 35.5%). Promise kept: sold to Reza (Fenrir) at buyout Rp 27M.
 - **Jul 2007** Prime results now rolled from the model: Poker ~124K daily players, net 25.69M (incl. Harvest Village dev team).
 
-**Current position: end of July 2007.**
+- **Aug 2007** Harvest Village design locked: generic countryside for the world, Desa Panen (kampung theme) for Indonesia. Launch Feb 2008. Future-farm-game features added (order board, crop mastery, collections, crafting, roadside shop, neighborhood co-ops, seasonal events). Cross-promotion inside Prime Poker approved.
+
+**Current position: August 2007.**
 
 ---
 
