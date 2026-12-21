@@ -77,6 +77,38 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## Mar – Jun 2008 (Tommy's share, Rp millions)
+| Month | Melati | Site | Prime (80%) | Mom 20% | Total | Big moves | Rupiah cash |
+|---|---|---|---|---|---|---|---|
+| Mar 08 | 50.96 | 22.06 | 307.25 | 76.81 | 383.42 | – | 1,385.95 |
+| Apr 08 | 83.87 | 22.48 | 412.89 | 103.22 | 522.40 | Building 950 + setup 177 | 781.35 |
+| May 08 | 45.49 | 22.52 | 556.23 | 139.06 | 627.40 | BUMI T1–T3 +4,758.9 | 6,167.65 |
+| Jun 08 | 43.97 | 22.28 | 751.64 | 187.91 | 821.05 | BUMI T4 +1,714.1; Mac/iPhone -66; USD -7,500 | 1,136.80 |
+(Total includes Kenanga 3.16M/mo. Melati is after Mom's 3M and includes card sales.)
+
+## BUMI exit
+| Tranche | Shares | Price | Gross |
+|---|---|---|---|
+| Early May | 212,500 | ~7,200 | 1,530.0M |
+| Mid May | 212,500 | ~7,500 | 1,593.8M |
+| Late May | 212,000 | ~7,800 | 1,653.6M |
+| Jun 9 | 212,500 | ~8,100 | 1,721.3M |
+| **Total** | 849,500 | avg ~7,650 | **6,498.6M** (net ~6,473M after 0.4%) |
+Profit vs cost 1,432.6M: **~4.5x**.
+
+## USD position (Jun 2008)
+Rp 7.5B → ~$810,800 @ ~9,250. Plan: sell when rupiah ~12,000 (Nov 2008).
+
+## Net worth (end of June 2008): ~Rp 8.8B (excl. Prime's market value)
+| Asset | Value |
+|---|---|
+| Rupiah cash | 1,136.80M |
+| USD (~$810.8K) | 7,500.00M |
+| BCA | 27.00M |
+| Melati / Kenanga / site | 106.93M |
+| Building (Mom's name) | 950M (family) |
+| Prime | not valued yet (~Rp 940M net/month) |
+
 ## From March 2008
 - 20% of Prime's net → Mom's account (on top of her 3M monthly)
 - Ruko bought in Mom's name: ~Rp 950M (April 2008, from tins)

@@ -147,7 +147,12 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Mar 2008** Tommy tells Mom about Prime (Prime Poker + Harvest Village). From March, **20% of Prime's net goes to Mom's own account**. Mom quits her job and runs the catering as a business with hired cooks.
 - **Apr 2008** The ruko is bought **in Mom's name** (~Rp 950M). Becomes Prime HQ (floors 1–2) and the future mining floor (3). 2009 mining target: ~10% of the network (default).
 
-**Current position: April 2008.**
+- **Mar–Jun 2008** Prime explodes: Poker 248K → 310K daily players, Harvest Village 44K → 107K daily farmers. Mom's 20% totals ~Rp 507M in four months. MVP: Maya + Samurai Specter cards (April). RO popularity 0.80 → 0.75.
+- **May–Jun 2008** 🪨 **BUMI sold** in 4 tranches (~7,200 / 7,500 / 7,800 / 8,100) → ~Rp 6.47B net. Jaka sells his own 45,000 shares for ~Rp 351M.
+- **Jun 2008** Rp 7.5B converted to US dollars at ~9,250 (~$810,800), waiting for the rupiah to hit ~12,000 in Nov 2008.
+- **Jun 2008** App Store prep: 3 MacBooks, 3 iPhones (grey market), Apple developer account under the CV.
+
+**Current position: end of June 2008.**
 
 ---
 
