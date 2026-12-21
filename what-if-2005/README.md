@@ -22,6 +22,7 @@ An interactive what-if story. Tommy wakes up in Jakarta on **March 14, 2005**, t
   - Zeny cash-out cap raised by +6M/month for the same reason
   - Fame multiplier on forging: +5%/month, cap 1.5x. RO popularity: 2006 = 1.0, 2007 ~0.9, 2008 ~0.75
   - GM rolls MVP card jackpots every month (1/10,000 per kill)
+  - Prime (Poker + Harvest Village) monthly results are rolled from `prime_model.py`: Facebook's real user growth, our share of it (game quality, early timing, clean growth vs Zynga's marketing), revenue per daily player, and costs (servers, staff, payments/marketing 25%)
 - **Real history:** Claude's "future knowledge" uses real events (Aug 2005 rupiah drop, Oct 2005 fuel hike, May–June 2006 stock crash).
 
 ---
@@ -125,6 +126,8 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jun 2007** Farming game project starts (Prime). Target launch early 2008, more than a year before the farming boom.
 
 - **Jul 2007** Drake Card auctioned publicly on jormungan.net for publicity. Reza agrees on one condition: the next MVP card goes to Fenrir first. Bidding war: Valhalla's GM_Odin wins at Rp 31.5M over Fenrir. ~8,000 new site registrations during auction week.
+
+- **Jul 2007** Farming game named **Harvest Village** (Indonesian: *Desa Panen*). Target launch Feb 2008.
 
 **Current position: early July 2007.**
 
