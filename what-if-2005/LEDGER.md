@@ -55,6 +55,30 @@ All amounts in rupiah. "Tins" = cash at home.
 | Feb 2007 | Kenanga | +3.16M | 91.17M |
 | Feb 2007 | jormungan.net (Tommy 80%) | +7.60M | 98.77M |
 
+| Mar 1, 2007 | BUMI Wave 4 (85,500 @ ~1,150) | -98.33M | 0.44M |
+| Mar 2007 | Melati (Tommy 80%) - Mom 3M | +100.27M | 100.71M |
+| Mar 2007 | Kenanga | +3.16M | 103.87M |
+| Mar 2007 | jormungan.net (Tommy 80%) | +8.56M | 112.43M |
+| Mar 2007 | Prime: monthly 6.5M + setup 13.1M | -19.60M | 92.83M |
+
+## March 2007 report
+- MVP kills 3,531 (31.6%), card chance 29.8% → no card
+- MVP loot 100% sold: 52.97M. Old stockpile sold: 42.66M. Zeny +6M. Forging x1.35 = 9.59M
+- Melati revenue 168.33M, net 129.09M (Jaka 25.82M)
+- Site volume ~500M → 10.7M net
+- Prime setup: 2 dev PCs 6.6M + Flash license 6.5M
+
+## Net worth (end of March 2007): ~811.1M
+| Asset | Value |
+|---|---|
+| Tins | 92.83M |
+| BUMI (457,000 @ ~1,250 est.) | 571.25M |
+| BCA | 27.00M |
+| Melati stake | 63.30M |
+| Kenanga stake | 35.63M |
+| Website etc. | 8.00M |
+| Prime (setup cost) | 13.10M |
+
 ## February 2007 report
 - MVP kills 3,843 (38.1%), card chance 31.9% → no card
 - Grand Bazaar: 70% of 74.95M stockpile sold at -15% → 44.60M. Stockpile left ~42.66M market

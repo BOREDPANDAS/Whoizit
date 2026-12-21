@@ -110,7 +110,11 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Feb 1, 2007** BUMI Wave 3: 85,000 shares @ ~Rp 1,000. New rule: put monthly cash into BUMI until it hits Rp 5,000.
 - **Feb 2007** "Jormungan Grand Bazaar" event on jormungan.net: 7 days, event prices (-15%) labeled so the reference price stays. 70% of the MVP stockpile sold. MVP share 38.1% (3,843 kills), no card (31.9%).
 
-**Current position: end of February 2007.**
+- **Mar 1, 2007** Mom's monthly raised to 3M. BUMI Wave 4: 85,500 @ ~1,150.
+- **Mar 4** Family day at Ragunan Zoo with Mom, siblings, and all three step siblings. Promise: every Sunday is family day.
+- **Mar 2007** **Prime** game studio founded (under Jaka's CV). Team: Adit, Bimo, Laras (Reza's university friends, programmers), Rina (art). Plan: Prime Poker (play money, no cash-out; ads + cosmetics) for Facebook Platform day (May 24, 2007), then a farming game early 2008. MVP stockpile fully sold. MVP share 31.6% (3,531 kills), no card (29.8%).
+
+**Current position: end of March 2007.**
 
 ---
 
