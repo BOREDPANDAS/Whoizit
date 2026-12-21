@@ -22,7 +22,7 @@ An interactive what-if story. Tommy wakes up in Jakarta on **March 14, 2005**, t
   - Zeny cash-out cap raised by +6M/month for the same reason
   - Fame multiplier on forging: +5%/month, cap 1.5x. RO popularity: 2006 = 1.0, 2007 ~0.9, 2008 ~0.75
   - GM rolls MVP card jackpots every month (1/10,000 per kill)
-  - Prime (Poker + Harvest Village) monthly results are rolled from `prime_model.py`: Facebook's real user growth, our share of it (game quality, early timing, clean growth vs Zynga's marketing), revenue per daily player, and costs (servers, staff, payments/marketing 25%)
+  - Prime monthly results continue from the previous month's actual numbers, with growth rolled from the ranges in `prime_model.py`: Facebook's real user growth, our share of it (game quality, early timing, clean growth vs Zynga's marketing), revenue per daily player, and costs (servers, staff, payments/marketing 25%)
 - **Real history:** Claude's "future knowledge" uses real events (Aug 2005 rupiah drop, Oct 2005 fuel hike, May–June 2006 stock crash).
 
 ---
@@ -159,7 +159,11 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jul 2008** Family house plan: gated, safe, flood-free area expected to appreciate, ~Rp 2.1B, in Mom's name; Mom chips in from her own share.
 - **2008 investment plan:** USD → sell at ~12,000 (Nov); buy Indonesian blue chips at the Oct 28 bottom; buy gold near the 2008 low; Bitcoin mining Jan 2009.
 
-**Current position: July 2008.**
+- **Jul 10, 2008** 🚀 **Poker Frenzy** launches on day one of the App Store. Slow start (~22K copies by July 31), loved by reviewers.
+- **Jul 2008** RF floor 3 running: trappers + guards hold the Calliana spot; first boss elemental jackpot (~Rp 30M). Prime Facebook games: Poker ~364K daily, Harvest Village ~147K daily.
+- **Jul 2008** House hunt in Rawamangun with Mom: a flood-free gated-cluster house found; purchase end of August. Investment split approved.
+
+**Current position: end of July 2008.**
 
 ---
 
