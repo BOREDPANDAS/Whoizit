@@ -104,7 +104,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Jan 5, 2007** Osiris Card offered to Reza at buyout price Rp 22M through jormungan.net escrow. Reza buys it. Alliance trust up.
 
-**Current position: early January 2007.**
+- **Jan 2007** jormungan.net goes multi-game: RF Online and Seal Online sections (item DB, price tracker, escrow), each with a game lead recruited from Kaskus. Lineage II on hold (mostly private servers in Indonesia). MVP share 37.9% (4,229 kills), no card (34.5%).
+
+**Current position: end of January 2007.**
 
 ---
 

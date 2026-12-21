@@ -45,6 +45,28 @@ All amounts in rupiah. "Tins" = cash at home.
 | Jan 3, 2007 | BUMI Wave 2 | -69.92M | 2.40M |
 | Jan 5, 2007 | Osiris Card sold to Reza (22M; 3% fee to site; Melati 80/20) | +17.60M | 20.00M |
 
+| Jan 2007 | Melati (Tommy 80%) - Mom | +65.39M | 85.39M |
+| Jan 2007 | Kenanga | +3.16M | 88.55M |
+| Jan 2007 | jormungan.net (Tommy 80%) | +2.72M | 91.27M |
+| Jan 2007 | Multi-game expansion setup | -3.00M | 88.27M |
+
+## January 2007 report
+- MVP kills 4,229 (37.9%), card chance 34.5% → no card
+- Loot 63.44M, sold 41.23M; stockpile ~74.95M market (needs a sales push)
+- Forging x1.25 = 8.88M
+- Site: RO volume 200M (6.0M fees), RF+Seal half month 60M (1.8M), ads 0.8M, costs 5.2M → 3.4M net
+
+## Net worth (end of January 2007): ~531.9M
+| Asset | Value |
+|---|---|
+| Tins | 88.27M |
+| BUMI (286,500 @ ~950 est.) | 272.18M |
+| BCA | 27.00M |
+| Melati stake | 63.30M |
+| Kenanga stake | 35.63M |
+| MVP stockpile (half) | 37.50M |
+| Website + CV + expansion | 8.00M |
+
 ## December 2006 report
 - 🎰 MVP kills 4,143 (37.1%), card chance 33.9% → **OSIRIS CARD** (unsold, est. ~20M)
 - Loot 62.15M, sold 40.39M, unsold 21.75M; stockpile ~67.75M market
