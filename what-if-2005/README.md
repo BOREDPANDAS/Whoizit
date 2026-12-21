@@ -95,7 +95,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Oct** Tech plan revealed (Facebook 2006/2007, App Store 2008, Bitcoin 2009). Starts building an Indonesian RO portal (item DB, Kaskus price tracker, MVP timer, forging calculator) with a built-in escrow marketplace. Jaka registers a CV to hold escrow funds. MVP share 33.5% (3,735 kills), no MVP card (31% chance).
 
-**Current position: end of October 2006. Site ready to launch Nov 1 (name pending).**
+- **Nov 1** **jormungan.net** launches: RO portal + escrow marketplace (3% fee). "Jormungan Official" verified section; Jormungan prices become the server's reference. Reza agrees: Fenrir gets a 48h first-pick window, then items go public. MVP share 38.8% (4,192 kills), no MVP card (34% chance, third dry month).
+
+**Current position: end of November 2006.**
 
 ---
 

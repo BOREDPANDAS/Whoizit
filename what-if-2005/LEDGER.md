@@ -34,6 +34,27 @@ All amounts in rupiah. "Tins" = cash at home.
 | Oct 2006 | Kenanga | +3.16M | 88.74M |
 | Oct 2006 | Website + CV setup | -5.00M | 83.74M |
 
+| Nov 2006 | Melati (Tommy 80%) - Mom | +64.54M | 148.28M |
+| Nov 2006 | Kenanga | +3.16M | 151.44M |
+| Nov 2006 | jormungan.net (Tommy 80%) | +0.72M | 152.16M |
+
+## November 2006 report
+- MVP kills 4,192 (38.8%), card chance 34.2% → **no card**
+- Loot 62.88M, sold 40.87M (site raised sell-through to 65%); stockpile sold via site 15M; stockpile now ~61M market
+- Jormungan Verified pricing: cards/gear +5%
+- jormungan.net: trade volume 80M, fees 2.4M, ads 0.3M, admins 1.6M, hosting 0.2M → net 0.9M (Tommy 80 / Jaka 20)
+
+## Net worth (end of November 2006): ~348.9M
+| Asset | Value |
+|---|---|
+| Tins | 152.16M |
+| BCA | 27.00M |
+| Stocks (est. ~1,700) | 35.28M |
+| Melati stake | 63.30M |
+| Kenanga stake | 35.63M |
+| MVP stockpile (half value) | 30.50M |
+| Website + CV | 5.00M |
+
 ## October 2006 MVP report
 - MVP kills: 3,735 (33.5% share). Card chance 31.2% → **no card**
 - Loot 56.02M → sold 28.01M, stockpile now ~54M at market (counted at half)
