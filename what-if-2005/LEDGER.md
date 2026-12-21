@@ -61,6 +61,16 @@ All amounts in rupiah. "Tins" = cash at home.
 - Forging x1.30 = 9.23M; event cost 2M
 - Site: volume ~460M (RO 280M, RF+Seal 180M) → fees 13.8M + ads 1.2M - costs 5.5M = 9.5M
 
+## Mom's income (Sep 2005 – Feb 2007)
+| Source | Period | Total |
+|---|---|---|
+| Monthly from Tommy (500K) | Sep 2005 – Apr 2006 (8 mo) | 4.00M |
+| Monthly from Tommy (1M) | May 2006 – Feb 2007 (10 mo) | 10.00M |
+| Catering profit | Jun 2006 – Feb 2007 | ~22.30M |
+| Food corner 40% | Sep 2006 – Feb 2007 | ~4.80M |
+| **Total** | | **~41.10M** |
+From March 2007: monthly from Tommy raised to **3M**. Mom's total ≈ 6.4M/month.
+
 ## BUMI DCA rule
 Buy with monthly cash until BUMI reaches Rp 5,000. Then stop and hold. Sell May–early June 2008.
 Position after Wave 3: 371,500 shares, cost 340.16M.
