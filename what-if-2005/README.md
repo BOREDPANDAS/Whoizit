@@ -102,7 +102,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Dec** 🎰 **JACKPOT: Osiris Card** (MVP kills 4,143, 37.1% share, 33.9% chance).
 - **Jan 3, 2007** BUMI Wave 2: December profit → 76,000 shares @ ~Rp 920. Total 286,500 shares. Plan: sell May–early June 2008.
 
-**Current position: January 2007. Osiris Card unsold (decision pending).**
+- **Jan 5, 2007** Osiris Card offered to Reza at buyout price Rp 22M through jormungan.net escrow. Reza buys it. Alliance trust up.
+
+**Current position: early January 2007.**
 
 ---
 

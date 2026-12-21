@@ -43,6 +43,7 @@ All amounts in rupiah. "Tins" = cash at home.
 | Dec 2006 | Kenanga | +3.16M | 69.76M |
 | Dec 2006 | jormungan.net (Tommy 80%) | +2.56M | 72.32M |
 | Jan 3, 2007 | BUMI Wave 2 | -69.92M | 2.40M |
+| Jan 5, 2007 | Osiris Card sold to Reza (22M; 3% fee to site; Melati 80/20) | +17.60M | 20.00M |
 
 ## December 2006 report
 - 🎰 MVP kills 4,143 (37.1%), card chance 33.9% → **OSIRIS CARD** (unsold, est. ~20M)
