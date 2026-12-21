@@ -129,7 +129,12 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Jul 2007** Farming game named **Harvest Village** (Indonesian: *Desa Panen*). Target launch Feb 2008.
 
-**Current position: early July 2007.**
+- **Jul 1** BUMI Wave 8: 64,000 @ ~2,600.
+- **Jul 2007** Tommy starts junior high (scholarship). Keeps a low profile at school.
+- **Jul 2007** 🎰 **JACKPOT: Maya Card** (MVP 39.3%, 4,384 kills, 35.5%). Promise kept: sold to Reza (Fenrir) at buyout Rp 27M.
+- **Jul 2007** Prime results now rolled from the model: Poker ~124K daily players, net 25.69M (incl. Harvest Village dev team).
+
+**Current position: end of July 2007.**
 
 ---
 

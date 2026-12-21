@@ -72,7 +72,26 @@ All amounts in rupiah. "Tins" = cash at home.
 | Jul 2007 | Drake Card auction 31.5M (3% fee to site; Melati 80/20) | +25.20M | 166.51M |
 
 ## Promise to Fenrir
-Next MVP card: offered to Reza first at buyout price.
+Kept: Maya Card sold to Reza at buyout (Jul 2007).
+
+| Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
+| Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
+
+## July 2007 report
+- 🎰 MVP 4,384 kills (39.3%), chance 35.5% → **MAYA CARD** → Reza at 27M (fee 0.81M)
+- Melati net 100.29M (Jaka 20.06M). Site volume ~700M → 16.4M net
+- Prime (model roll): Poker 123,987 DAU, revenue 99.10M, net 25.69M
+
+## Net worth (end of July 2007): ~2.13 BILLION
+| Asset | Value |
+|---|---|
+| Tins | 140.91M |
+| BUMI (679,500 @ ~2,700 est.) | 1,834.65M |
+| BCA | 27.00M |
+| Melati stake | 63.30M |
+| Kenanga stake | 35.63M |
+| Website etc. | 8.00M |
+| Prime (cost basis) | 23.10M |
 
 ## June 2007 report
 - 🎰 MVP 4,252 kills (39.4%), chance 34.6% → **DRAKE CARD** (unsold, est. ~25M)
