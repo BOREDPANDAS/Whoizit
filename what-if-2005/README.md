@@ -146,6 +146,14 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 ---
 
+## Roadmap 2008–2010 (planned Feb 2008)
+- **BUMI exit:** sell 849,500 shares in 4 tranches, early May → first week of June 2008 (real peak: Rp 8,750 intraday on Jun 10, 2008). Est. ~Rp 6.5B.
+- **Cash parking:** time deposits + convert part to USD before Oct 2008; sell USD when the rupiah touches ~12,000 (Nov 2008).
+- **Jul 10, 2008:** iPhone App Store opens → Prime launch-day app.
+- **Oct 28, 2008:** IHSG bottom (1,111) → buy blue chips; 2009 rally.
+- **Jan 2009:** Bitcoin launches → CPU mining on dedicated PCs; buy small amounts once exchanges exist (late 2009 / 2010); self-custody.
+- **2009:** angel investing in Indonesian startups (marketplace era); Harvest Village rides the farming boom.
+
 ## Open threads
 - 🌐 Tech roadmap: RO portal + escrow (2006) → Facebook apps (2007) → App Store day one (Jul 2008) → Bitcoin + GPU mining (2009–2010)
 - 🔮 Post-RO future (golden years ~2004–2007; Point Blank era ~2009)
