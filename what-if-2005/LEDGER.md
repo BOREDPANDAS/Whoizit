@@ -66,6 +66,27 @@ All amounts in rupiah. "Tins" = cash at home.
 | May 1, 2007 | BUMI Wave 6 (47,500 @ ~1,600) | -76.00M | 0.66M |
 | May 2007 | Melati 72.53 / Kenanga 3.16 / site 10.88 / Prime -9.5 +2.7 ads | +79.77M | 80.43M |
 
+| Jun 1, 2007 | BUMI Wave 7 (40,000 @ ~2,000) | -80.00M | 0.43M |
+| Jun 2007 | Melati 75.65 / Kenanga 3.16 / site 12.0 / Prime net 50.07 | +140.88M | 141.31M |
+
+## June 2007 report
+- 🎰 MVP 4,252 kills (39.4%), chance 34.6% → **DRAKE CARD** (unsold, est. ~25M)
+- Forging x1.50 (cap) = 10.65M. Melati net 98.31M (Jaka 19.66M)
+- Site volume ~650M → 15.0M net
+- Prime Poker: 377,776 installs, 112,618 DAU, peak 22,670 online; 954 payers × $6.69 = $6,385; 478 VIP = $2,385; ads 8.75M; revenue 88.56M; fees 3.99M; servers 18M; team 6.5M; rebuild 10M → **net 50.07M**
+
+## Net worth (end of June 2007): ~1.65 BILLION
+| Asset | Value |
+|---|---|
+| Tins | 141.31M |
+| BUMI (615,500 @ ~2,200 est.) | 1,354.10M |
+| BCA | 27.00M |
+| Melati stake | 63.30M |
+| Kenanga stake | 35.63M |
+| Website etc. | 8.00M |
+| Prime (cost basis) | 23.10M |
+| Drake Card (est.) | 25.00M |
+
 ## April 2007 report
 - MVP 3,798 kills (35.2%), card chance 31.6% → no card. Loot 56.97M. Forging x1.40 = 9.94M
 - Melati net 90.79M (Jaka 18.16M). Site volume ~550M → 12.3M net

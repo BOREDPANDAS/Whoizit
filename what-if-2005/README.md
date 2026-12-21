@@ -119,7 +119,12 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **May 24, 2007** Facebook Platform opens. **Prime Poker** goes live the same day. ~62,000 installs by May 31; ~45% come back the next day. MVP 36.0% (4,016), no card.
 - **End of May 2007** Net worth passes **Rp 1.2 billion**. BUMI position alone passes Rp 1 billion (est.).
 
-**Current position: end of May 2007.**
+- **Jun 1** BUMI Wave 7: 40,000 @ ~2,000.
+- **Jun 2007** Prime Poker servers rebuilt for 100K online. Chip packs (outside Indonesia only, no cash-out, no transfers) + Prime VIP ($4.99/mo; Indonesia gets cosmetic VIP). June: ~378K installs, ~113K daily players, ~954 chip buyers, ~478 VIPs.
+- **Jun 2007** 🎰 **JACKPOT: Drake Card** (MVP 39.4%, 4,252 kills, 34.6% chance).
+- **Jun 2007** Farming game project starts (Prime). Target launch early 2008, more than a year before the farming boom.
+
+**Current position: end of June 2007.**
 
 ---
 
