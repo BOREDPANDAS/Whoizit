@@ -93,12 +93,14 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Sep** Jormungan takes ~32% of all MVP kills on the server (3,464 kills). No MVP card this month (29% chance). Server's top MVP guild.
 
-**Current position: end of September 2006.**
+- **Oct** Tech plan revealed (Facebook 2006/2007, App Store 2008, Bitcoin 2009). Starts building an Indonesian RO portal (item DB, Kaskus price tracker, MVP timer, forging calculator) with a built-in escrow marketplace. Jaka registers a CV to hold escrow funds. MVP share 33.5% (3,735 kills), no MVP card (31% chance).
+
+**Current position: end of October 2006. Site ready to launch Nov 1 (name pending).**
 
 ---
 
 ## Open threads
-- 🌐 Tommy's secret internet plan (unrevealed since chapter 18)
+- 🌐 Tech roadmap: RO portal + escrow (2006) → Facebook apps (2007) → App Store day one (Jul 2008) → Bitcoin + GPU mining (2009–2010)
 - 🔮 Post-RO future (golden years ~2004–2007; Point Blank era ~2009)
 - 📈 Stock holdings, plan to exit before the 2008 crash
 - 🪙 Bitcoin (2009–2010)

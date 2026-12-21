@@ -30,6 +30,26 @@ All amounts in rupiah. "Tins" = cash at home.
 | Sep 2006 | Melati (Tommy 80%) - Mom | +37.88M | 42.63M |
 | Sep 2006 | Kenanga (Tommy 67%, after Mom's 40% of food) | +3.16M | 45.79M |
 
+| Oct 2006 | Melati (Tommy 80%) - Mom | +39.79M | 85.58M |
+| Oct 2006 | Kenanga | +3.16M | 88.74M |
+| Oct 2006 | Website + CV setup | -5.00M | 83.74M |
+
+## October 2006 MVP report
+- MVP kills: 3,735 (33.5% share). Card chance 31.2% → **no card**
+- Loot 56.02M → sold 28.01M, stockpile now ~54M at market (counted at half)
+- Forging x1.10 fame = 7.81M
+
+## Net worth (end of October 2006): ~274.3M
+| Asset | Value |
+|---|---|
+| Tins | 83.74M |
+| BCA | 27.00M |
+| Stocks (est. ~1,570) | 32.58M |
+| Melati stake | 63.30M |
+| Kenanga stake | 35.63M |
+| MVP stockpile (half value) | 27.00M |
+| Website + CV (cost) | 5.00M |
+
 ## September 2006 MVP report
 - MVP kills: 3,464 (32.1% server share)
 - MVP card chance this month: 29.3% → rolled: **no card**
