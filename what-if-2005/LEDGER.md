@@ -27,6 +27,25 @@ All amounts in rupiah. "Tins" = cash at home.
 | Aug 2006 | Kenanga expansion + food corner (Tommy 67%) | -19.63M | 9.75M |
 | Aug 2006 | BCA deposit | -5.00M | 4.75M |
 
+| Sep 2006 | Melati (Tommy 80%) - Mom | +37.88M | 42.63M |
+| Sep 2006 | Kenanga (Tommy 67%, after Mom's 40% of food) | +3.16M | 45.79M |
+
+## September 2006 MVP report
+- MVP kills: 3,464 (32.1% server share)
+- MVP card chance this month: 29.3% → rolled: **no card**
+- MVP loot value 51.96M → sold 25.98M, stockpiled 25.98M
+- 12 high-value normal cards among ~660 (included in card revenue)
+
+## Net worth (end of September 2006): ~216.5M
+| Asset | Value |
+|---|---|
+| Tins | 45.79M |
+| BCA | 27.00M |
+| Stocks (est. ~1,530) | 31.75M |
+| Melati stake (cost) | 63.30M |
+| Kenanga stake (cost) | 35.63M |
+| MVP loot stockpile (50% of market) | 13.00M |
+
 ## Net worth (end of August 2006): ~160.6M
 
 | Asset | Value |

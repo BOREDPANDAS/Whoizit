@@ -17,6 +17,10 @@ An interactive what-if story. Tommy wakes up in Jakarta on **March 14, 2005**, t
   - RO's Indonesian player base is huge, so the farm house doesn't flood the market. The limit is how fast you can sell.
   - Refining breaks gear, so demand for gear never stops
   - MVP cards are a jackpot/showpiece; MVPs are the source of fame
+  - MVPs respawn ~hourly; ~15 MVP types in reach; Jormungan takes 30–40% of server MVP kills
+  - MVP regular loot ~15K avg/kill; ~50% sells each month (market depth), the rest is stockpiled
+  - Fame multiplier on forging: +5%/month, cap 1.5x. RO popularity: 2006 = 1.0, 2007 ~0.9, 2008 ~0.75
+  - GM rolls MVP card jackpots every month (1/10,000 per kill)
 - **Real history:** Claude's "future knowledge" uses real events (Aug 2005 rupiah drop, Oct 2005 fuel hike, May–June 2006 stock crash).
 
 ---
@@ -87,7 +91,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Sep 1** Kenanga reopens with 12 PCs and a snack/coffee/food corner.
 - **Sep** Mom becomes a 40% partner in the food corner (sweat equity, supplies rice boxes + gorengan).
 
-**Current position: early September 2006.**
+- **Sep** Jormungan takes ~32% of all MVP kills on the server (3,464 kills). No MVP card this month (29% chance). Server's top MVP guild.
+
+**Current position: end of September 2006.**
 
 ---
 
