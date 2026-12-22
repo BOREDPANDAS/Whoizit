@@ -263,7 +263,12 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Oct 2010** Public graphics-card mining spreads; Prime adds 15 cards to keep 15%.
 - **Dec 2010** Team JRM: **3rd** at the national (third try, no title yet). JRM: 881 partner warnets. Prime earns ~Rp 121B a month before tax.
 
-**Current position: end of 2010. Vault ~565,149 BTC · Operating wallet ~159,274 BTC.**
+- **Jan 2011** Prime year-end bonus: **Rp 15B pool** (everyone gets ~6 months' salary, leads more). Tommy hands the team the **Future Features Roadmap** (`PRIME_FUTURE_ROADMAP.md`): one major feature per game per quarter, 2011–2014. Facebook announces its payment system becomes mandatory for games by July 1, 2011; Prime will comply.
+- **Jan 2011** Last BTC purchase: **50,400 bought in total** (~$9K).
+- **Feb 9, 2011** Bitcoin reaches **$1** for the first time. Prime's ~770K BTC ≈ $770K.
+- **Q1 2011** Graphics-card mining explodes worldwide; Prime's share falls (10% → 5% → 2%), as planned. Tidewar: 7.45M Facebook + 3.82M mobile daily (March). Harvest Village mobile launches.
+
+**Current position: end of March 2011. Vault ~600,648 BTC · Operating ~174,926 BTC.**
 
 ---
 
