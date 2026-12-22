@@ -258,7 +258,12 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jul 2010** **Tidewar global blitz:** marketing budget x10 (~Rp 2B → ~Rp 20B a month) across the US, Canada, UK, Germany, France, Australia, Japan, Korea. Localized into 6 languages, regional servers (US, Europe, Asia), Facebook/Google/mobile ads, trailers, city billboards, Gamescom (Aug) + Tokyo Game Show (Sep), a Tidewar World Clan Championship announced for 2011. Every campaign tracked: cost per player vs. what a player spends.
 - **Jul 2010** Mobile MOBA research update (Dimas): touch controls solved (left-thumb joystick + drag-to-aim skills), works on the new iPhone over Wi-Fi; Indonesian 3G still too laggy. First playable 2011, Android tests 2012, launch target 2014.
 
-**Current position: July 2010. Vault ~360,065 BTC · Operating wallet ~69,333 BTC.**
+- **Jul 2010** The first big Bitcoin exchange opens; a famous tech site posts about Bitcoin and thousands of newcomers arrive. Prime keeps buying 4,200 BTC a month and withdrawing the same day.
+- **Jul–Dec 2010** 🌍 **Tidewar goes global:** Facebook 1.75M → **6.21M** daily, mobile 0.68M → **2.51M** daily (~8.7M total). Times Square, London, Tokyo billboards; Gamescom; Tokyo Game Show; a US studio launches a look-alike base-raiding game in December ("the Tidewar clone").
+- **Oct 2010** Public graphics-card mining spreads; Prime adds 15 cards to keep 15%.
+- **Dec 2010** Team JRM: **3rd** at the national (third try, no title yet). JRM: 881 partner warnets. Prime earns ~Rp 121B a month before tax.
+
+**Current position: end of 2010. Vault ~565,149 BTC · Operating wallet ~159,274 BTC.**
 
 ---
 

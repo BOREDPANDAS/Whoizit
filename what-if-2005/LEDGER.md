@@ -77,6 +77,29 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## July – December 2010 (Rp millions, after tax; Tidewar marketing Rp 20B/month)
+| Month | Tidewar daily (FB / mobile) | Prime pre-tax | Prime → Tommy | Mom 20% | Jaka 15% | Total to Tommy | Into stocks | Cash | 🔒 Vault | 💼 Op |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Jul | 2.22M / 0.79M | 33,112 | 15,450 | 4,544 | 2,726 | 16,557 | 12,686 | 15,940 | 395,784 | 85,093 |
+| Aug | 2.90M / 0.92M | 44,829 | 20,764 | 6,107 | 3,664 | 21,961 | 17,009 | 20,193 | 432,899 | 101,550 |
+| Sep | 3.47M / 1.26M | 56,357 | 25,986 | 7,643 | 4,586 | 27,137 | 21,149 | 25,480 | 463,514 | 114,757 |
+| Oct | 4.50M / 1.69M | 80,777 | 37,075 | 10,904 | 6,543 | 38,334 | 29,987 | 32,977 | 495,659 | 128,729 |
+| Nov | 5.21M / 2.08M | 95,194 | 43,615 | 12,828 | 7,697 | 44,567 | 35,094 | 41,750 | 530,999 | 144,299 |
+| Dec | 6.21M / 2.51M | 121,177 | 55,388 | 16,291 | 9,774 | 56,439 | 44,591 | 52,898 | 565,149 | 159,274 |
+BTC bought by Dec 2010: 46,200 (all in the Vault). 1 MVP card (H2).
+
+## End of 2010 snapshot (estimates)
+| Asset | Value |
+|---|---|
+| Rupiah cash | ~52.9B |
+| Stocks (Indonesia + US; cost ~277B) | ~364B |
+| Gold | ~2.9B |
+| Cafés, JRM, warehouse, rigs, fleet (85%) | ~17.5B |
+| **Total (excl. Prime + BTC)** | **~Rp 437B (~$48.6M)** |
+| Prime (~Rp 90B net/month after tax) | big-company valuation territory |
+| BTC: 724,423 (at ~$0.30) | ~$217K |
+Mom's 20% in H2 2010 ≈ Rp 58.3B. Jaka's 15% ≈ Rp 35.0B. Studio owners ≈ Rp 32B.
+
 ## April – June 2010 (Rp millions, after ~25% corporate tax)
 | | Apr | May | Jun |
 |---|---|---|---|
