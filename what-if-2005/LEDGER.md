@@ -77,6 +77,22 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## April – June 2011 (Rp millions, after tax and Aetheria fund)
+| | Apr | May | Jun |
+|---|---|---|---|
+| 🏝️ Tidewar daily (FB / mobile) | 7.64M / 4.20M | 7.77M / 4.66M | 7.70M / 5.50M |
+| Prime pre-tax (incl. Aetheria team costs) | 160,872 | 175,847 | 186,955 |
+| Prime after tax | 120,654 | 131,886 | 140,216 |
+| → 🌍 Aetheria fund (30%) | 36,196 | 39,566 | 42,065 |
+| → Studio owners | 9,042 | 9,919 | 10,568 |
+| → Mom 20% | 15,083 | 16,480 | 17,517 |
+| → Jaka 15% | 9,050 | 9,888 | 10,510 |
+| **Total to Tommy** | **52,279** | **57,040** | **60,449** |
+| Into stocks | 41,263 | 45,072 | 47,799 |
+| **Rupiah cash** | **101,286** | **112,554** | **124,504** |
+| 🔒 Vault / 💼 Op BTC | 602,952 / 176,078 | 604,502 / 176,853 | 605,454 / 177,330 |
+Aetheria fund balance end of June 2011: **Rp 117.8B**.
+
 ## January – March 2011 (Rp millions, after tax)
 | | Jan | Feb | Mar |
 |---|---|---|---|

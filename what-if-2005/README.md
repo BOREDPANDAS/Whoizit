@@ -272,7 +272,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Apr 2011** New **gacha team** (Project LEGENDS), revised: an **original high-fantasy world** (no national theme; sci-fi/future looks only as later skins), gorgeous anime-style art, built in 3 phases toward an **open-world action RPG** (2018–2019). Leads: **Yuni** (game director, ex-Harvest Village engineer), **Rina** (creative director), **Fajar** (economy + live ops, the guild's gacha veteran from MapleStory). Fair gacha rules: published odds, pity guarantee, no "complete the set" gacha, spending limits for minors, no cash-out. Phase 1 (2012): mobile hero-collection RPG in the world, ~Rp 45B. Phase 2 (2014–2015): 3D action gacha on phones, ~Rp 150B. Phase 3 (2018–2019): open-world action RPG for phones + PC + consoles, ~Rp 1T+. Same world and characters across all three. Art: Rina + top illustrators from Japan, Korea, China.
 - **Apr 2011** The world is named **AETHERIA** (working name). **30% of Prime's after-tax profit** goes into the Aetheria fund every month (before Mom/Jaka/Tommy splits). Deep lore: a lore team (lead writer Arini, Japanese scenario writer Kenji Morita, a historian-style lore keeper) writes a world bible: 10,000 years of history, gods, kingdoms, languages, mysteries planned to unfold over a decade. Music: composer Elias Varga + music director; full live-orchestra recordings, a theme for every kingdom and every major hero; later concerts.
 
-**Current position: April 2011. Vault ~600,648 BTC · Operating ~174,926 BTC.**
+- **Apr–Jun 2011** Bitcoin's first big bubble: ~$1 → ~$8 (May) → **~$31 peak (June 8)**. **June 19:** the biggest exchange is hacked and the price briefly crashes there; Prime loses nothing (nothing was ever left on an exchange). Tidewar: ~7.7M Facebook + 5.5M mobile daily. Prime switches its Facebook games to Facebook's payment system (mandatory July 1). Aetheria fund: ~Rp 117.8B by June.
+
+**Current position: end of June 2011. Vault ~605,454 BTC · Operating ~177,330 BTC.**
 
 ---
 
