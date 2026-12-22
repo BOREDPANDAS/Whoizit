@@ -200,7 +200,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Feb 2009** Tommy hands Bimo the full SERPENT design (see `SERPENT_design.md`). Pilot at Kenanga in week 6.
 - **Feb 2009** Mom takes over food for all cafés: her catering grows into **Dapur Ibu**, with a central kitchen near HQ supplying Melati, Kenanga, and the 4 Jormungan cafés. Terms: Mom gets 40% of each café's food profit (same as Kenanga), runs menus, hiring, and quality.
 
-**Current position: February 2009.**
+- **Feb 2009** Tommy (13) starts focusing on himself: in his first life he was undernourished and didn't grow much. New routine: real meals from Mom, sleep, sports (swimming + basketball), sun, simple skincare, a doctor's check-up. Entertainment idea parked for now.
+- **Feb 2009** Harvest Village passes **1 million daily players**. 4 café buildings bought; fit-out started. Mining total: 22,100 BTC.
+
+**Current position: end of February 2009.**
 
 ---
 
