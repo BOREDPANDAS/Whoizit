@@ -274,7 +274,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Apr–Jun 2011** Bitcoin's first big bubble: ~$1 → ~$8 (May) → **~$31 peak (June 8)**. **June 19:** the biggest exchange is hacked and the price briefly crashes there; Prime loses nothing (nothing was ever left on an exchange). Tidewar: ~7.7M Facebook + 5.5M mobile daily. Prime switches its Facebook games to Facebook's payment system (mandatory July 1). Aetheria fund: ~Rp 117.8B by June.
 
-**Current position: end of June 2011. Vault ~605,454 BTC · Operating ~177,330 BTC.**
+- **Jul 2011** **Facebook deal** (negotiated by Reza + Laras, coordinated by Sari): 5-year agreement. Facebook keeps its public 30% rate, but returns **10% as advertising credits**, plus guaranteed featuring, early access to new platform features, and a dedicated partner team. Effective cut ≈ **20%**, saving ~Rp 15B a month. Prime commits to keep its games on Facebook and use Facebook's payments there.
+
+**Current position: July 2011. Vault ~605,454 BTC · Operating ~177,330 BTC.**
 
 ---
 
