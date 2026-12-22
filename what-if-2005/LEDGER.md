@@ -77,6 +77,32 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## 2012 (Rp millions)
+Q1 2012 (Jan–Mar): about the same as Dec 2011, ~100,000/month to Tommy (~300,000 total, ~240,000 into stocks, cash +60,000). Harvest Village + Poker sold in March ($273M: half to the New Games Fund, half to Jormungan Capital).
+
+| Month | Tidewar daily (FB / mobile) | Aetheria daily | Prime pre-tax | → New Games Fund (bal.) | Mom | Jaka | Total to Tommy | Into stocks |
+|---|---|---|---|---|---|---|---|---|
+| Apr | 7.08M / 11.76M | – | 317,793 | 71,503 (1.82T) | 29,618 | 17,771 | 101,763 | 80,851 |
+| May | 6.80M / 12.16M | – | 339,432 | 76,372 (1.90T) | 31,641 | 18,985 | 108,640 | 86,352 |
+| Jun | 6.66M / 12.34M | – | 335,777 | 75,550 (1.97T) | 31,298 | 18,779 | 107,474 | 85,419 |
+| Jul | 6.43M / 12.51M | 1.77M | 448,474 | 100,907 (2.07T) | 42,954 | 25,772 | 147,103 | 117,123 |
+| Aug | 6.14M / 12.99M | 1.94M | 432,011 | 97,203 (2.17T) | 41,107 | 24,664 | 140,826 | 112,101 |
+| Sep | 5.81M / 13.17M | 1.99M | 448,382 | 100,886 (2.27T) | 42,945 | 25,767 | 147,075 | 117,100 |
+| Oct | 5.61M / 13.63M | 2.09M | 468,431 | 105,397 (2.38T) | 44,781 | 26,868 | 153,315 | 122,092 |
+| Nov | 5.45M / 13.85M | 2.35M | 494,808 | 111,332 (2.49T) | 47,661 | 28,597 | 163,108 | 129,926 |
+| Dec | 5.16M / 14.23M | 2.55M | 512,290 | 115,265 (2.60T) | 49,256 | 29,553 | 168,530 | 134,264 |
+Rupiah cash end of 2012: ~531,000. (Studio owners also earn 11% of Aetheria; small effect, not shown separately.)
+
+## End of 2012 snapshot (estimates)
+| Asset | Value |
+|---|---|
+| Rupiah cash | ~0.53T |
+| Stocks (cost ~2.18T) | ~2.49T |
+| Tommy's part of Jormungan Capital | ~0.78T |
+| Businesses | ~0.03T |
+| **Total (excl. Prime + BTC)** | **~Rp 3.8T (~$397M)** |
+| BTC 786,981 (at ~$13.5) | ~$10.6M |
+
 ## July – December 2011 (Rp millions; Facebook deal saves ~15,000/month pre-tax)
 | Month | Tidewar daily (FB / mobile) | Prime pre-tax | Aetheria fund (cum.) | Mom | Jaka | Total to Tommy | Into stocks | Cash |
 |---|---|---|---|---|---|---|---|---|

@@ -297,7 +297,12 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Apr 2012** Tommy gives Bayu a Dota 2 baseline playbook ("my read after watching and studying the patches"): play both split-push and fast grouped styles, a private replay-analysis tool, wide hero pools, bootcamps in Europe + China, a 48-hour patch-day protocol, health + sports psychology. The team researches the rest.
 
-**Current position: April 2012. Tommy is 15–16. Vault ~608,251 BTC · Operating ~178,730 BTC.**
+- **2012** *"Kanata e"* peaks at **#3** on the Japanese charts. **May:** Tommy turns 16. **July:** starts senior high (same school as Rizky).
+- **Jul 2012** 🚀 **Aetheria (Phase 1) launches** in Indonesia, Southeast Asia, and Japan: ~1.77M daily players in the first month → ~2.55M by December, ~Rp 160–200B revenue a month.
+- **Aug 2012** A new studio from Finland launches its own base-raiding game on phones. Tidewar mobile growth slows but keeps climbing (~14.2M mobile daily by Dec); Tidewar on Facebook declines as players move to phones (~5.2M).
+- **2012** JRM Apparel's first drop sells out in one day. Team JRM Dota 2: **top 4 in Southeast Asia**. Jormungan Pay's e-money license under review at Bank Indonesia. New Games Fund: ~Rp 2.6T.
+
+**Current position: end of 2012. Tommy is 16. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
 
