@@ -185,6 +185,14 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jan 2009** 80% of remaining free cash goes into stocks for the 2009–2010 recovery (Indonesian banks, Astra group, coal/energy rebound, more US tech).
 - **Crypto roadmap:** mine BTC 2009–2010, buy small amounts once a market exists (late 2009/2010), avoid keeping coins on exchanges (Mt. Gox collapses in Feb 2014), join the **Ethereum crowdsale (Jul–Aug 2014)** with some BTC, watch later coins case by case.
 
+- **Jan 2009** Prime Studios ownership: **Reza 5%**, **Laras, Adit, Bimo 2% each** (4-year vesting). Holding keeps 89%.
+- **Jan 2009** Restructure into a group:
+  - **PT Jormungan Holding** (Mom 85% for Tommy, Jaka 15%)
+    - PT Prime Interaktif (games, 89%)
+    - jormungan.net, mining operation
+    - **PT Jormungan Capital**: in-house fund for the family's money (stocks, US stocks, gold, Bitcoin treasury, venture bets, property). Rules: max 25% in one position, ≥15% cash, no borrowing. Outside money only later, with a proper license.
+  - All investments move out of Jaka's personal accounts into Jormungan Capital.
+
 **Current position: January 2009.**
 
 ---
