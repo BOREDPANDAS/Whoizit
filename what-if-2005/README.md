@@ -283,7 +283,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Jan 2012** The Aetheria fund becomes the **Prime New Games Fund**: Aetheria + the mobile MOBA (Dimas). Aetheria Phase 1 = a hero-collection game with a deep story and a battle system (elements, reactions, team switching) built to carry straight into the open world later.
 
-**Current position: end of 2011. Tommy is 15. Vault ~608,251 BTC · Operating ~178,730 BTC.**
+- **Jan 2012** Aetheria trailer: song *"Kanata e"* sung by famous Japanese ballad singer **Hana Mizuki** (fictional), composed by Elias, lyrics by Arini + a Japanese lyricist. Released as a single in Japan the same week.
+- **Jan–Mar 2012** Buyout offers (up to $4.5B) all refused. Instead **Harvest Village + Prime Poker** (Facebook-only, about to decline) are auctioned by Sari. Winner: **the rival social game company, $273M cash** (no stock). Close: March 2012, with 6 months of handover support. Their teams move to Tidewar, Aetheria, and the MOBA.
+
+**Current position: end of 2011 → March 2012. Tommy is 15. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
 
