@@ -255,7 +255,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **May 22, 2010** Bitcoin's famous pizza day (10,000 BTC for two pizzas). Tommy orders two pizzas for the warehouse crew, paid in rupiah.
 - **Jun 2010** Apple's developer conference: Laras + Reza attend; Tidewar shown on stage in a session, no design award. **Tidewar for iPhone** launches with the new iPhone (~333K players in week one). Tidewar on Facebook: ~1.75M daily.
 
-**Current position: end of June 2010. Vault ~360,065 BTC · Operating wallet ~69,333 BTC.**
+- **Jul 2010** **Tidewar global blitz:** marketing budget x10 (~Rp 2B → ~Rp 20B a month) across the US, Canada, UK, Germany, France, Australia, Japan, Korea. Localized into 6 languages, regional servers (US, Europe, Asia), Facebook/Google/mobile ads, trailers, city billboards, Gamescom (Aug) + Tokyo Game Show (Sep), a Tidewar World Clan Championship announced for 2011. Every campaign tracked: cost per player vs. what a player spends.
+- **Jul 2010** Mobile MOBA research update (Dimas): touch controls solved (left-thumb joystick + drag-to-aim skills), works on the new iPhone over Wi-Fi; Indonesian 3G still too laggy. First playable 2011, Android tests 2012, launch target 2014.
+
+**Current position: July 2010. Vault ~360,065 BTC · Operating wallet ~69,333 BTC.**
 
 ---
 
