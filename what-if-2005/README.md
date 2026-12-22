@@ -289,6 +289,12 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Mar 2012** Sale proceeds (~Rp 2.48T): **half → New Games Fund** (~Rp 1.24T; fund now ~Rp 1.75T), **half → Jormungan Capital** (~Rp 1.24T). Mom's 20% and Jaka's 15% are tracked as their stakes inside Jormungan Capital.
 - **Mar 2012** New direction: **brand first, money second.**
 
+- **Mar 2012** Brand expansion:
+  - 💳 **Jormungan Pay** (digital wallet): e-money license application with Bank Indonesia; lead Ibu Melinda (hired, ex-bank digital payments). First uses: game top-ups, Jormungan cafés, JRM warnets, jormungan.net. Launch target 2013.
+  - 🎬 **Jormungan Entertainment**: Aetheria anime with a Japanese studio (target 2015), Aetheria orchestra concerts with Hana Mizuki, a music label, a creator network for Indonesian YouTubers. Lead: Kevin Hartono (hired, ex-music label).
+  - 👕 **JRM Apparel**: jerseys, hoodies, Aetheria collabs; designed in Bandung (Indonesia's clothing-store capital). Leads: Ayu + a Bandung brand owner.
+  - 🎮 **Team JRM Dota 2** (Bayu): top players recruited from across Southeast Asia, a gaming house in Jakarta. Goal: **The International**.
+
 **Current position: March 2012. Tommy is 15–16. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
