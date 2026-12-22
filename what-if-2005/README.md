@@ -268,7 +268,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Feb 9, 2011** Bitcoin reaches **$1** for the first time. Prime's ~770K BTC ≈ $770K.
 - **Q1 2011** Graphics-card mining explodes worldwide; Prime's share falls (10% → 5% → 2%), as planned. Tidewar: 7.45M Facebook + 3.82M mobile daily (March). Harvest Village mobile launches.
 
-**Current position: end of March 2011. Vault ~600,648 BTC · Operating ~174,926 BTC.**
+- **Apr 2011** New **gacha team** (Project LEGENDS): a mobile hero-collection puzzle-RPG with Nusantara + world-myth heroes, set in the Tidewar universe. Leads: **Yuni** (game director, ex-Harvest Village engineer), **Rina** (creative director), **Fajar** (economy + live ops, the guild's gacha veteran from MapleStory). Fair gacha rules: published odds, pity guarantee, no "complete the set" gacha, spending limits for minors, no cash-out. Budget ~Rp 45B through launch (mid-2012: Indonesia, Southeast Asia, Japan).
+
+**Current position: April 2011. Vault ~600,648 BTC · Operating ~174,926 BTC.**
 
 ---
 
