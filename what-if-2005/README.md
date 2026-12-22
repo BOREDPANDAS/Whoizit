@@ -176,7 +176,11 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Dec 2008** Farm leadership: **4 team leaders** (Dimas: RO, Yoga: RF, Sari: Seal, Bayu: MapleStory + new games), each gets **3% of Melati's net**. Their job: learn new and upcoming games and write the strategies. All other farm workers: **+Rp 300K every 3 months**.
 - **Dec 2008** More blue chips: Rp 3B now (IHSG ~1,300) + Rp 3B planned for early March 2009 (2009 low). US tech stocks with $125K via an offshore brokerage account in Jaka's name (PT agreement): Apple, Amazon, Google, Netflix, Priceline.
 
-**Current position: early December 2008.**
+- **Dec 2008** Christmas on the App Store: Poker Frenzy sells ~136K copies. Prime: Poker ~779K daily, Harvest Village ~677K daily. Prime net ~Rp 6.1B in December. Blue chips Wave A (Rp 3B) bought.
+- **Jan 2, 2009** First monthly report meeting: 4 farm leaders, Laras (Prime), Jaka (PT + warnets). Reports every month from now on.
+- **Jan 3, 2009** Bitcoin's genesis block. **Jan 9** the first Bitcoin software is released; Prime's floor 3 starts mining (target ~10% of the network).
+
+**Current position: January 2009.**
 
 ---
 
