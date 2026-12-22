@@ -312,7 +312,13 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Aug 2013** 🏆 **Team JRM finishes 3rd at The International** in Seattle (~$290K prize, all to the players).
 - **Dec 2013** New Games Fund reaches its **Rp 4T cap**; contributions stop. Mobile MOBA in full production (launch 2014). Tidewar Facebook keeps declining (~2.1M); Tidewar mobile ~15.3M; Aetheria ~3.7M daily.
 
-**Current position: end of 2013. Tommy is 17. Vault ~608,251 BTC · Operating ~178,730 BTC.**
+- **Feb 2014** Mt. Gox halts withdrawals and collapses. Jormungan had **zero coins there** (everything was moved out after the 2011 hack). BTC falls from ~$850 to ~$450–550.
+- **Jul 2014** 🏆🏆 **Team JRM WINS The International 2014** (~$5M first prize, all to the players). Bayu kept his promise.
+- **Jul 22, 2014** Ethereum crowdsale opens. Jormungan Capital buys ~2,500 *fresh* BTC with rupiah cash (Vault + operating wallet untouched), sends them from ~200 addresses in the first 14 days at 2,000 ETH/BTC → **~5,000,000 ETH**. Cost ~$1.55M.
+- **Sep 2014** 🚀 **HEROFALL** (Prime's mobile 5v5 MOBA) launches worldwide: 20.2M downloads and ~4.7M daily players in month one. Team JRM's new champions are its ambassadors.
+- **2014 mining** ~425 BTC (Jan–Sep). The mining era is over.
+
+**Current position: end of September 2014. Tommy is 18. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
 

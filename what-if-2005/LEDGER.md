@@ -77,6 +77,28 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## 2014, Jan–Sep (Rp millions)
+| Quarter | Tidewar FB / mobile (end) | Aetheria (end) | Prime pre-tax | Mom | Jaka | To Tommy | Into stocks |
+|---|---|---|---|---|---|---|---|
+| Q1 | 1.51M / 15.41M | 4.11M | 2,031,103 | 271,152 | 162,691 | 925,818 | 738,974 |
+| Q2 | 1.16M / 15.24M | 4.33M | 2,033,382 | 271,456 | 162,874 | 926,852 | 739,802 |
+| Q3 (+HEROFALL Sep) | 0.85M / 15.05M | 4.63M | 2,105,478 | 281,470 | 168,882 | 960,896 | 767,037 |
+New Games Fund capped at Rp 4T, so the 30% now flows to shareholders. HEROFALL launched Sep 2014: 20.2M downloads, ~4.7M daily players.
+Rupiah cash end Sep 2014: ~1,533,312.
+ETH crowdsale: ~2,500 BTC bought with cash (~$1.55M) → ~5,000,000 ETH.
+₿ Mined Jan–Sep 2014: 425 → **Total ~816,006** (Vault and operating wallet untouched).
+
+## End of Sep 2014 snapshot (estimates; rupiah ~12,000/$)
+| Asset | Value |
+|---|---|
+| Rupiah cash | ~1.53T |
+| Stocks | ~7.3T |
+| Tommy's part of Jormungan Capital | ~0.9T |
+| **Total (excl. Prime, BTC, ETH)** | **~Rp 9.7T (~$810M)** |
+| BTC ~816,006 (at ~$400) | ~$326M |
+| ETH ~5,000,000 | not trading yet (network launches Jul 2015) |
+| **Total** | **~$1.14B** + Prime + ETH |
+
 ## 2013 (Rp millions)
 | Quarter | Tidewar FB / mobile (end) | Aetheria (end) | Prime pre-tax | New Games Fund (end) | Mom | Jaka | To Tommy | Into stocks |
 |---|---|---|---|---|---|---|---|---|
