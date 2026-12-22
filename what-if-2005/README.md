@@ -173,7 +173,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Nov 2008** Rupiah touches 12,000. $200K sold at ~11,900 → Rp 2.0B into gold. $125K kept in dollars for US tech stocks (offshore account via the PT). MVP: Phreeoni card.
 - **Sep–Nov 2008** Facebook partnership boosts Prime: Poker 470K → 672K daily, Harvest Village 246K → 504K daily.
 
-**Current position: end of November 2008.**
+- **Dec 2008** Farm leadership: **4 team leaders** (Dimas: RO, Yoga: RF, Sari: Seal, Bayu: MapleStory + new games), each gets **3% of Melati's net**. Their job: learn new and upcoming games and write the strategies. All other farm workers: **+Rp 300K every 3 months**.
+- **Dec 2008** More blue chips: Rp 3B now (IHSG ~1,300) + Rp 3B planned for early March 2009 (2009 low). US tech stocks with $125K via an offshore brokerage account in Jaka's name (PT agreement): Apple, Amazon, Google, Netflix, Priceline.
+
+**Current position: early December 2008.**
 
 ---
 
