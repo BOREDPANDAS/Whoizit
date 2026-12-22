@@ -302,7 +302,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Aug 2012** A new studio from Finland launches its own base-raiding game on phones. Tidewar mobile growth slows but keeps climbing (~14.2M mobile daily by Dec); Tidewar on Facebook declines as players move to phones (~5.2M).
 - **2012** JRM Apparel's first drop sells out in one day. Team JRM Dota 2: **top 4 in Southeast Asia**. Jormungan Pay's e-money license under review at Bank Indonesia. New Games Fund: ~Rp 2.6T.
 
-**Current position: end of 2012. Tommy is 16. Vault ~608,251 BTC · Operating ~178,730 BTC.**
+- **2012–2013 school year** Tommy: **rank 1 every semester**, math club captain, provincial math olympiad gold (turns down newspaper interviews). Full body routine with professionals: pediatric checkups, dermatologist, dentist + clear braces, nutritionist (meals from Dapur Ibu), personal trainer (age-appropriate strength + mobility), school swim team, 9 hours of sleep. +6 cm this year.
+
+**Current position: mid-2013. Tommy is 17. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
 
