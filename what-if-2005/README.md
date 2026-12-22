@@ -213,6 +213,8 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Mar 2009** **Warnet-in-a-Box** becomes a Jormungan business (under the holding). Pak Hendra (Reza's father) is the **exclusive hardware supplier** (2-year contract, volume pricing), not a partner. A Jormungan hardware brand + flagship store in **Mangga Dua** (Jakarta's electronics district): showroom, warnet package sales, service center.
 
+- **Mar 2009** **JRM** hardware brand (lines: VENOM premium PCs, FANG peripherals, COIL warnet packages, HATCH budget). Team: **Bayu** = Brand & Esports lead (Team JRM), **Pak Darmawan** (hired, ex-electronics retail chain) = Operations & Retail. Sourcing, B2B sales, service, marketing teams (~35 people). **Fajar** replaces Bayu as farm leader (MapleStory + new games). Budget year 1 ~Rp 5.6B.
+
 **Current position: March 2009.**
 
 ---
