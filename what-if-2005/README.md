@@ -237,7 +237,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jan 2010** **Mobile MOBA research team** (lead: Dimas) — not competing with the PC giant; building a 5v5 MOBA for phones, launch window ~2014 when cheap Android phones and 3G reach Indonesian teens.
 - **Mining speed:** one new graphics card ≈ 1,750× one floor-3 PC. The full warehouse (30 cards, ~10.5 GH/s) ≈ 1,250× the **entire** Bitcoin network of Dec 2009. Throttled to ~10%: a fraction of one card. Enough to keep ~10% through 2010.
 
-**Current position: end of January 2010.**
+- **Feb 2010** **THE VAULT:** all ~190K BTC moved to cold storage (offline laptop, new keys, spread over many addresses). 3 encrypted backups (Mom's home safe, a Jakarta bank box, a Singapore bank box); passphrase memorized by Tommy + a sealed emergency copy with the lawyer. Rule: the Vault is never touched; every future 10% share goes straight in.
+- **Feb 2010** Mining raised to **15%**: 10% → Vault, 5% → **one operating wallet** (one wallet file, many addresses inside, backed up 3 times). 15 more graphics cards ordered for Q4 2010.
+
+**Current position: February 2010.**
 
 ---
 
