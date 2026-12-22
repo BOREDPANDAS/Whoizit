@@ -23,6 +23,7 @@ An interactive what-if story. Tommy wakes up in Jakarta on **March 14, 2005**, t
   - Fame multiplier on forging: +5%/month, cap 1.5x. RO popularity: 2006 = 1.0, 2007 ~0.9, 2008 ~0.75
   - GM rolls MVP card jackpots every month (1/10,000 per kill)
   - Prime monthly results continue from the previous month's actual numbers, with growth rolled from the ranges in `prime_model.py`: Facebook's real user growth, our share of it (game quality, early timing, clean growth vs Zynga's marketing), revenue per daily player, and costs (servers, staff, payments/marketing 25%)
+- **Taxes:** from April 2010, ~25% corporate tax is deducted from company profits before any split.
 - **Real history:** Claude's "future knowledge" uses real events (Aug 2005 rupiah drop, Oct 2005 fuel hike, May–June 2006 stock crash).
 
 ---
@@ -243,6 +244,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Feb 2010 → Feb 2011** Buy **~50,000 BTC** with cash, ~4,200 a month, through the tiny early markets, slowly so the price isn't pushed. Withdraw to cold storage after every buy; never leave coins on an exchange. Bought coins go to the Vault.
 - **Jan–Mar 2010** **Tidewar explodes:** ~0.77M → 1.04M → 1.24M daily players; revenue ~Rp 6.1B → 18.4B → 24.1B a month. Prime becomes ~Rp 24B net/month. Studio owners (Reza 5%, Laras/Adit/Bimo 2% each) earn 11% of Tidewar, vesting.
 - **Apr 3, 2010** 📱 Tidewar on the iPad's launch day.
+
+- **Apr 2010** Inbound decisions: ✅ Apple (feature + WWDC invite; Laras + Reza go). ❌ Buyout offer, Silicon Valley investors, China license, Facebook's new payments (for now). Sari handles Lyto and Point Blank deals, press, and banks without ever naming Tommy. Lawyer files to cancel the bad-faith "Tidewar" trademark; Tidewar trademarks filed in 30+ countries.
+- **Apr 2010** **Taxes:** voluntary corrected filings for 2008–2009 (~Rp 28.5B including interest), split Mom 20% / Jaka 15% / Tommy rest. From now on ~25% corporate tax is deducted from company profits in every ledger. Prime moves to the Large Taxpayer Office with a dedicated account representative. No favors bought: influence only through legal means (associations, creative-industry programs, being the cleanest big taxpayer in the sector).
 
 **Current position: April 2010. Vault ~265,560 BTC · Operating wallet ~28,382 BTC.**
 

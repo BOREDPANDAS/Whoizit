@@ -77,6 +77,18 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## April 2010: back taxes
+| Item | Rp millions |
+|---|---|
+| Prime + group taxable profit 2008–2009 (est.) | ~120,000 |
+| Tax owed at 2008–2009 rates, minus what was already paid | ~23,000 |
+| Interest for late payment (~2%/month) | ~5,500 |
+| **Total back taxes** | **~28,500** |
+| Mom's share (20%) | 5,700 |
+| Jaka's share (15% of the rest) | 3,420 |
+| **Tommy's share** | **19,380** |
+| Tommy's rupiah cash after payment | 21,728.5 − 19,380 = **2,348.5** |
+
 ## January – March 2010 (Tommy, Rp millions)
 | | Jan | Feb | Mar |
 |---|---|---|---|
