@@ -213,18 +213,18 @@ purchases (id, player_id, platform, item, amount, receipt, at)
 
 ---
 
-## 14. Art direction (goal: better-looking than anything in its genre)
+## 14. Art direction (v1.1, cooler war tone: goal is the best-looking game in its genre)
 
-- **Style:** bright, warm, tropical. Chunky, readable silhouettes. Slightly exaggerated proportions. Every unit recognizable at thumb size.
-- **Look:** 3D models rendered to 2D isometric sprites (looks premium, runs on 2009 hardware).
-- **Palette:** turquoise sea, white sand, deep green jungle, warm wood, gold accents.
-- **Life:** water animation, palm trees swaying, birds, villagers walking around the island. Islands should feel alive even when you're doing nothing.
-- **Feel:** every tap gets a response: bounce, sparkle, sound.
+- **Mood:** an archipelago at war. Epic, a little dangerous, still readable and fun. Not cute.
+- **Style:** stylized realism. Strong silhouettes, armor and weapons with weight, slightly heroic proportions. Every unit recognizable at thumb size.
+- **Look:** 3D models rendered to 2D isometric sprites (premium look, runs on 2009 hardware).
+- **Palette:** cool base (deep navy sea, slate rock, steel, teal, storm grey, moonlit greens) with **warm accents only for action**: fire, torches, cannon flashes, gold loot. Warm = danger and reward.
+- **Lighting:** dramatic. Overcast skies, rim light on units, fog over the water, rain during raids, fires burning after a battle.
+- **Life:** waves crashing on rocks, flags snapping in the wind, sentries pacing walls, ships rocking in the harbor.
+- **Feel:** heavy impacts: screen shake on explosions, debris, smoke, satisfying destruction.
 - Style guide + 3 "golden" reference screens approved by Tommy before production art starts.
 
 **Pipeline:** concept sketch → color key → 3D model → render 8 directions × animations → sprite sheets → in-game test at actual size.
-
----
 
 ## 15. Production plan
 

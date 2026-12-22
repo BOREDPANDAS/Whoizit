@@ -206,6 +206,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Mar 2009** **Tide Kingdoms** (working title): an original archipelago base-builder with sea raids, Clan Wars from launch, cross-play Facebook + iPad + iPhone, fair monetization. Full design + technical framework handed to the studio (`TIDE_KINGDOMS_design.md`). Launch target: Facebook Jan 2010.
 - **Mar 2009** **Prime Art Studio** founded in Bandung (near the big art and design schools): art director hired from abroad, ~20 artists (concept, 3D, animation, UI, effects). Budget ~Rp 2.5B/year.
 
+- **Mar 2009** Tide Kingdoms art direction changed to a **cooler war tone** (navy, steel, storm grey; warm colors only for fire and loot).
+- **Mining roadmap:** current 4 CPUs are enough for ~10% through most of 2009 → add CPUs late 2009 / early 2010 → GPU rigs from mid-2010 (~15–25 high-end cards by end of 2010) → keeping 10% in 2011–2012 would need thousands of GPUs, so the share is allowed to fall → buy the first dedicated mining machines (ASICs) in early 2013.
+
 **Current position: March 2009.**
 
 ---
