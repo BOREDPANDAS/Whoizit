@@ -240,7 +240,11 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Feb 2010** **THE VAULT:** all ~190K BTC moved to cold storage (offline laptop, new keys, spread over many addresses). 3 encrypted backups (Mom's home safe, a Jakarta bank box, a Singapore bank box); passphrase memorized by Tommy + a sealed emergency copy with the lawyer. Rule: the Vault is never touched; every future 10% share goes straight in.
 - **Feb 2010** Mining raised to **15%**: 10% → Vault, 5% → **one operating wallet** (one wallet file, many addresses inside, backed up 3 times). 15 more graphics cards ordered for Q4 2010.
 
-**Current position: February 2010.**
+- **Feb 2010 → Feb 2011** Buy **~50,000 BTC** with cash, ~4,200 a month, through the tiny early markets, slowly so the price isn't pushed. Withdraw to cold storage after every buy; never leave coins on an exchange. Bought coins go to the Vault.
+- **Jan–Mar 2010** **Tidewar explodes:** ~0.77M → 1.04M → 1.24M daily players; revenue ~Rp 6.1B → 18.4B → 24.1B a month. Prime becomes ~Rp 24B net/month. Studio owners (Reza 5%, Laras/Adit/Bimo 2% each) earn 11% of Tidewar, vesting.
+- **Apr 3, 2010** 📱 Tidewar on the iPad's launch day.
+
+**Current position: April 2010. Vault ~265,560 BTC · Operating wallet ~28,382 BTC.**
 
 ---
 

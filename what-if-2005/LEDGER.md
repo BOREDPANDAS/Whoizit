@@ -77,6 +77,26 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## January – March 2010 (Tommy, Rp millions)
+| | Jan | Feb | Mar |
+|---|---|---|---|
+| 🏝️ Tidewar daily players | 766K | 1.04M | 1.24M |
+| Tidewar revenue / net | 6,107 / 3,970 | 18,448 / 11,991 | 24,120 / 15,678 |
+| Prime total (incl. Poker, Harvest, Frenzy) | 12,022 | 20,201 | 23,632 |
+| → Mom 20% | 2,404 | 4,040 | 4,726 |
+| → Jaka 15% | 1,443 | 2,424 | 2,836 |
+| → Studio owners 11% of Tidewar (Tommy's part of it) | −297 | −897 | −1,173 |
+| Prime → Tommy | 7,878 | 12,840 | 14,897 |
+| Melati + Kenanga + site | 82.6 | 55.1 | 62.0 |
+| Cafés | 434.6 | 434.4 | 433.0 |
+| JRM (warnets) | 859.5 (362) | 740.2 (408) | 598.4 (445) |
+| **Total to Tommy** | **9,254.6** | **14,069.3** | **15,990.2** |
+| Into stocks (80% after 700 costs) | 6,843.7 | 10,695.4 | 12,232.2 |
+| **Rupiah cash** | **15,996.6** | **18,670.5** | **21,728.5** |
+| 🔒 Vault BTC (incl. bought) | 200,395 | 234,595 | 265,560 |
+| 💼 Operating wallet BTC | 0 | 15,000 | 28,382 |
+| BTC bought (cumulative) | 0 | 4,200 | 8,400 |
+
 ## July – December 2009 (Tommy, Rp millions)
 | Month | Prime total | Prime → Tommy | Cafés | JRM (warnets) | Total | Extra spend | Into stocks | Cash | BTC total |
 |---|---|---|---|---|---|---|---|---|---|
