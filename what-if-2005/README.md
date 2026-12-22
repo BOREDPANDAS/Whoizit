@@ -232,7 +232,12 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Nov 2009** 🏭 Mining warehouse ready; Bimo's private GPU miner moves in, switched on only to hold ~10%.
 - **Dec 2009** Team JRM: **2nd** again at the national. JRM: **308 partner warnets** (goal 300 ✅). **Tidewar closed beta on time** with 10,000 players. Year-end bonuses paid (Rp 2B pool). BTC total: **174,600**.
 
-**Current position: end of 2009. Tommy is 13–14.**
+- **Jan 2010** Tommy to the team about the rival farm game: "They're one step too late. Be confident." (Internal only, never on Kaskus.)
+- **Jan 11, 2010** 🚀 **TIDEWAR launches on Facebook.** ~224K installs on day one, ~766K daily players by Jan 31, 51% day-7 retention, ~Rp 6.1B revenue in the first 3 weeks. iPad version targeted for the iPad's launch day (Apr 2010).
+- **Jan 2010** **Mobile MOBA research team** (lead: Dimas) — not competing with the PC giant; building a 5v5 MOBA for phones, launch window ~2014 when cheap Android phones and 3G reach Indonesian teens.
+- **Mining speed:** one new graphics card ≈ 1,750× one floor-3 PC. The full warehouse (30 cards, ~10.5 GH/s) ≈ 1,250× the **entire** Bitcoin network of Dec 2009. Throttled to ~10%: a fraction of one card. Enough to keep ~10% through 2010.
+
+**Current position: end of January 2010.**
 
 ---
 
