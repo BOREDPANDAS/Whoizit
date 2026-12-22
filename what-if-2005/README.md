@@ -203,7 +203,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Feb 2009** Tommy (13) starts focusing on himself: in his first life he was undernourished and didn't grow much. New routine: real meals from Mom, sleep, sports (swimming + basketball), sun, simple skincare, a doctor's check-up. Entertainment idea parked for now.
 - **Feb 2009** Harvest Village passes **1 million daily players**. 4 café buildings bought; fit-out started. Mining total: 22,100 BTC.
 
-**Current position: end of February 2009.**
+- **Mar 2009** **Tide Kingdoms** (working title): an original archipelago base-builder with sea raids, Clan Wars from launch, cross-play Facebook + iPad + iPhone, fair monetization. Full design + technical framework handed to the studio (`TIDE_KINGDOMS_design.md`). Launch target: Facebook Jan 2010.
+- **Mar 2009** **Prime Art Studio** founded in Bandung (near the big art and design schools): art director hired from abroad, ~20 artists (concept, 3D, animation, UI, effects). Budget ~Rp 2.5B/year.
+
+**Current position: March 2009.**
 
 ---
 
