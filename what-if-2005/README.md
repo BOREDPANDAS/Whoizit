@@ -23,7 +23,7 @@ An interactive what-if story. Tommy wakes up in Jakarta on **March 14, 2005**, t
   - Fame multiplier on forging: +5%/month, cap 1.5x. RO popularity: 2006 = 1.0, 2007 ~0.9, 2008 ~0.75
   - GM rolls MVP card jackpots every month (1/10,000 per kill)
   - Prime monthly results continue from the previous month's actual numbers, with growth rolled from the ranges in `prime_model.py`: Facebook's real user growth, our share of it (game quality, early timing, clean growth vs Zynga's marketing), revenue per daily player, and costs (servers, staff, payments/marketing 25%)
-- **Aetheria fund:** from April 2011, 30% of Prime's after-tax profit is set aside for Aetheria before any split.
+- **Prime New Games Fund** (was the Aetheria fund): 30% of Prime's after-tax profit, set aside before any split, capped at Rp 4T. Pays for Aetheria (all phases) and the mobile MOBA.
 - **Taxes:** from April 2010, ~25% corporate tax is deducted from company profits before any split.
 - **Real history:** Claude's "future knowledge" uses real events (Aug 2005 rupiah drop, Oct 2005 fuel hike, May–June 2006 stock crash).
 
@@ -280,6 +280,8 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Sep 2011** 🏆 **Tidewar World Clan Championship** (Jakarta finals, streamed live): a UK clan wins.
 - **Nov 2011** Bitcoin bottoms around $2; Prime doesn't move a coin.
 - **Dec 2011** 🏆 **Team JRM wins its first national title** (4th try). Aetheria's 5 **golden heroes approved on the first try**. Tidewar ~8.1M Facebook + ~10M mobile daily. Aetheria fund ~Rp 470B.
+
+- **Jan 2012** The Aetheria fund becomes the **Prime New Games Fund**: Aetheria + the mobile MOBA (Dimas). Aetheria Phase 1 = a hero-collection game with a deep story and a battle system (elements, reactions, team switching) built to carry straight into the open world later.
 
 **Current position: end of 2011. Tommy is 15. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
