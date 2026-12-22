@@ -211,6 +211,8 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Mar 2009** Future-proof mining: a dedicated mining warehouse in an industrial area east of Jakarta (power + cooling + generator + racks), built in 2009, ready for GPU rigs in late 2009/2010 and ASICs in 2013. Bimo's team quietly writes a private graphics-card miner, switched on only as the network grows (10% rule stays). BTC total end of Feb 2009: 22,100.
 
+- **Mar 2009** **Warnet-in-a-Box** becomes a Jormungan business (under the holding). Pak Hendra (Reza's father) is the **exclusive hardware supplier** (2-year contract, volume pricing), not a partner. A Jormungan hardware brand + flagship store in **Mangga Dua** (Jakarta's electronics district): showroom, warnet package sales, service center.
+
 **Current position: March 2009.**
 
 ---
