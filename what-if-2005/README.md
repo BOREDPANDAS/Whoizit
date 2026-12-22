@@ -209,6 +209,8 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Mar 2009** Tide Kingdoms art direction changed to a **cooler war tone** (navy, steel, storm grey; warm colors only for fire and loot).
 - **Mining roadmap:** current 4 CPUs are enough for ~10% through most of 2009 → add CPUs late 2009 / early 2010 → GPU rigs from mid-2010 (~15–25 high-end cards by end of 2010) → keeping 10% in 2011–2012 would need thousands of GPUs, so the share is allowed to fall → buy the first dedicated mining machines (ASICs) in early 2013.
 
+- **Mar 2009** Future-proof mining: a dedicated mining warehouse in an industrial area east of Jakarta (power + cooling + generator + racks), built in 2009, ready for GPU rigs in late 2009/2010 and ASICs in 2013. Bimo's team quietly writes a private graphics-card miner, switched on only as the network grows (10% rule stays). BTC total end of Feb 2009: 22,100.
+
 **Current position: March 2009.**
 
 ---
