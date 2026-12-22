@@ -197,7 +197,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jan 2009** **SERPENT** billing system designed (Claude/Tommy) and built by Bimo's tech team: seat map, member cards, time packages, order-from-seat food menu, kitchen screen, points, remote PC control, game cache server, in-cafe bonuses for Prime games.
 - **Feb–Apr 2009** **Jormungan Net Café** brand: 4 high-end cafés near campuses (Depok/UI, Kemanggisan/Binus, Grogol/Trisakti-Untar, Rawamangun/UNJ), ~70 PCs each, buildings bought. Scouted by the 4 farm leaders. Jaka: new PT Jormungan Net under the holding, permits, lawyer; Anto + Gilang promoted to supervisors. Stock buying (80% rule) paused until May to fund it; Wave B stays.
 
-**Current position: end of January 2009.**
+- **Feb 2009** Tommy hands Bimo the full SERPENT design (see `SERPENT_design.md`). Pilot at Kenanga in week 6.
+- **Feb 2009** Mom takes over food for all cafés: her catering grows into **Dapur Ibu**, with a central kitchen near HQ supplying Melati, Kenanga, and the 4 Jormungan cafés. Terms: Mom gets 40% of each café's food profit (same as Kenanga), runs menus, hiring, and quality.
+
+**Current position: February 2009.**
 
 ---
 
