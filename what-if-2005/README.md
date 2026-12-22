@@ -226,7 +226,13 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jul 2009** **Sari** becomes Tommy's Chief of Staff (junior secretary: **Nadia**). Putri (her deputy) takes over Seal Online. Weekly one-page brief, Saturday meeting, Sundays blocked.
 - **Jul 25, 2009** First **Jormungan Group leadership meeting** (private room, a five-star hotel in central Jakarta). All leaders and up. Tommy chairs it openly as the founder. H2 2009 goals set.
 
-**Current position: end of July 2009.**
+- **Jun–Dec 2009** A rival farming game from the biggest US social game company launches (June) and grows at record speed. Harvest Village still passes **2 million daily** in September thanks to its head start, then levels off (~2.2M).
+- **Sep 2009** New high-end graphics cards launch; Prime buys the first batch (Oct). **Oct 5, 2009:** Bitcoin's first published price, ~1,309 BTC per $1. Our ~144K BTC ≈ $110.
+- **Oct 2009** 🎰 **Golden Thief Bug card** (MVP). Reza gets first pick at buyout.
+- **Nov 2009** 🏭 Mining warehouse ready; Bimo's private GPU miner moves in, switched on only to hold ~10%.
+- **Dec 2009** Team JRM: **2nd** again at the national. JRM: **308 partner warnets** (goal 300 ✅). **Tidewar closed beta on time** with 10,000 players. Year-end bonuses paid (Rp 2B pool). BTC total: **174,600**.
+
+**Current position: end of 2009. Tommy is 13–14.**
 
 ---
 

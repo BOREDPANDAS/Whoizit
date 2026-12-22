@@ -77,6 +77,30 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## July – December 2009 (Tommy, Rp millions)
+| Month | Prime total | Prime → Tommy | Cafés | JRM (warnets) | Total | Extra spend | Into stocks | Cash | BTC total |
+|---|---|---|---|---|---|---|---|---|---|
+| Jul | 7,523.6 | 5,116.1 | 429.3 | 571.5 (114) | 6,187.4 | – | 4,447.5 | 10,895.5 | 98,250 |
+| Aug | 7,022.2 | 4,775.1 | 413.1 | 336.9 (144) | 5,630.2 | – | 4,001.8 | 11,895.9 | 113,050 |
+| Sep | 7,363.8 | 5,007.4 | 403.5 | 811.2 (199) | 6,281.5 | warehouse 850 | 3,842.8 | 12,856.6 | 127,950 |
+| Oct | 7,956.8 | 5,410.6 | 409.2 | 417.0 (231) | 6,313.0 | GPUs 500 | 4,148.0 | 13,893.6 | 144,450 |
+| Nov | 7,924.8 | 5,388.9 | 403.0 | 727.1 (279) | 6,605.8 | – | 4,782.2 | 15,089.2 | 160,150 |
+| Dec | 8,400.5 | 5,712.3 | 433.4 | 402.7 (308) | 6,610.4 | bonuses 2,000 | 4,785.9 | 14,285.7 | 174,600 |
+(Studios + art 628/month deducted before the 80% split. Mom's 20% Jul–Dec ≈ Rp 9.24B; Jaka's 15% ≈ Rp 5.54B.)
+
+Prime Dec 2009: Poker ~1.43M daily, Harvest Village ~2.20M daily, Poker Frenzy 81,493 copies.
+
+## End of 2009 snapshot (estimates)
+| Asset | Value |
+|---|---|
+| Rupiah cash | 14.29B |
+| Indonesian + US stocks (cost ~45.2B) | ~66.6B |
+| Gold (~6.9 kg) | ~2.30B |
+| Cafés, JRM store, warehouse, GPUs, fleet (Tommy 85%) | ~16.8B |
+| **Total** | **~Rp 100B (~$10.6M)** |
+| + Prime (~Rp 8.4B net/month) | not valued |
+| + 174,600 BTC | ~$133 at the Oct 2009 price |
+
 ## May – June 2009
 | Item | May | June |
 |---|---|---|
