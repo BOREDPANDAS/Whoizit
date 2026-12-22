@@ -77,6 +77,29 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## July – December 2011 (Rp millions; Facebook deal saves ~15,000/month pre-tax)
+| Month | Tidewar daily (FB / mobile) | Prime pre-tax | Aetheria fund (cum.) | Mom | Jaka | Total to Tommy | Into stocks | Cash |
+|---|---|---|---|---|---|---|---|---|
+| Jul | 7.44M / 5.94M | 212,577 | 165,657 | 19,897 | 11,938 | 68,787 | 54,470 | 138,121 |
+| Aug | 7.52M / 6.84M | 232,246 | 217,912 | 21,731 | 13,038 | 75,103 | 59,522 | 153,002 |
+| Sep | 7.74M / 7.29M | 235,510 (incl. −8,000 championship) | 270,902 | 21,945 | 13,167 | 75,862 | 60,129 | 168,034 |
+| Oct | 7.73M / 8.01M | 270,284 | 331,716 | 25,286 | 15,172 | 86,874 | 68,939 | 185,269 |
+| Nov | 7.93M / 9.04M | 290,411 | 397,058 | 27,166 | 16,300 | 93,440 | 74,192 | 203,817 |
+| Dec | 8.12M / 9.97M | 325,252 | 470,240 | 30,421 | 18,253 | 104,459 | 83,007 | 224,569 |
+BTC end of 2011: Vault 608,251 · Operating 178,730 (total 786,981).
+
+## End of 2011 snapshot (estimates)
+| Asset | Value |
+|---|---|
+| Rupiah cash | ~224.6B |
+| Stocks (cost ~955B) | ~1,062B |
+| Gold | ~3.2B |
+| Businesses (85%) | ~20B |
+| **Total (excl. Prime + BTC)** | **~Rp 1.31 trillion (~$144M)** |
+| Prime (~Rp 244B/month after tax) | multi-billion-dollar company |
+| BTC 786,981 (at ~$4.7) | ~$3.7M |
+Mom's 20% in H2 2011 ≈ Rp 146B. Jaka's 15% ≈ Rp 88B.
+
 ## April – June 2011 (Rp millions, after tax and Aetheria fund)
 | | Apr | May | Jun |
 |---|---|---|---|

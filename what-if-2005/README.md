@@ -276,7 +276,12 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Jul 2011** **Facebook deal** (negotiated by Reza + Laras, coordinated by Sari): 5-year agreement. Facebook keeps its public 30% rate, but returns **10% as advertising credits**, plus guaranteed featuring, early access to new platform features, and a dedicated partner team. Effective cut ≈ **20%**, saving ~Rp 15B a month. Prime commits to keep its games on Facebook and use Facebook's payments there.
 
-**Current position: July 2011. Vault ~605,454 BTC · Operating ~177,330 BTC.**
+- **Jul 2011** Operating wallet: **hold everything, never move it**. (The Vault coins moved once, in Feb 2010, into cold storage; the operating-wallet coins have never moved since they were mined.)
+- **Sep 2011** 🏆 **Tidewar World Clan Championship** (Jakarta finals, streamed live): a UK clan wins.
+- **Nov 2011** Bitcoin bottoms around $2; Prime doesn't move a coin.
+- **Dec 2011** 🏆 **Team JRM wins its first national title** (4th try). Aetheria's 5 **golden heroes approved on the first try**. Tidewar ~8.1M Facebook + ~10M mobile daily. Aetheria fund ~Rp 470B.
+
+**Current position: end of 2011. Tommy is 15. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
 
