@@ -295,7 +295,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
   - 👕 **JRM Apparel**: jerseys, hoodies, Aetheria collabs; designed in Bandung (Indonesia's clothing-store capital). Leads: Ayu + a Bandung brand owner.
   - 🎮 **Team JRM Dota 2** (Bayu): top players recruited from across Southeast Asia, a gaming house in Jakarta. Goal: **The International**.
 
-**Current position: March 2012. Tommy is 15–16. Vault ~608,251 BTC · Operating ~178,730 BTC.**
+- **Apr 2012** Tommy gives Bayu a Dota 2 baseline playbook ("my read after watching and studying the patches"): play both split-push and fast grouped styles, a private replay-analysis tool, wide hero pools, bootcamps in Europe + China, a 48-hour patch-day protocol, health + sports psychology. The team researches the rest.
+
+**Current position: April 2012. Tommy is 15–16. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
 
