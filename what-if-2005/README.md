@@ -223,7 +223,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Jul 2009** Tommy's life: first family vacation (Bali) with Mom, siblings, and all three step siblings. Grew ~4 cm since February. Starts grade 8; best friend **Rizky** (the classmate who idolizes "king_ro") still doesn't know.
 
-**Current position: July 2009.**
+- **Jul 2009** **Sari** becomes Tommy's Chief of Staff (junior secretary: **Nadia**). Putri (her deputy) takes over Seal Online. Weekly one-page brief, Saturday meeting, Sundays blocked.
+- **Jul 25, 2009** First **Jormungan Group leadership meeting** (private room, a five-star hotel in central Jakarta). All leaders and up. Tommy chairs it openly as the founder. H2 2009 goals set.
+
+**Current position: end of July 2009.**
 
 ---
 
