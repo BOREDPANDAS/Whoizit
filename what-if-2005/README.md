@@ -23,6 +23,7 @@ An interactive what-if story. Tommy wakes up in Jakarta on **March 14, 2005**, t
   - Fame multiplier on forging: +5%/month, cap 1.5x. RO popularity: 2006 = 1.0, 2007 ~0.9, 2008 ~0.75
   - GM rolls MVP card jackpots every month (1/10,000 per kill)
   - Prime monthly results continue from the previous month's actual numbers, with growth rolled from the ranges in `prime_model.py`: Facebook's real user growth, our share of it (game quality, early timing, clean growth vs Zynga's marketing), revenue per daily player, and costs (servers, staff, payments/marketing 25%)
+- **Aetheria fund:** from April 2011, 30% of Prime's after-tax profit is set aside for Aetheria before any split.
 - **Taxes:** from April 2010, ~25% corporate tax is deducted from company profits before any split.
 - **Real history:** Claude's "future knowledge" uses real events (Aug 2005 rupiah drop, Oct 2005 fuel hike, May–June 2006 stock crash).
 
@@ -269,6 +270,7 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Q1 2011** Graphics-card mining explodes worldwide; Prime's share falls (10% → 5% → 2%), as planned. Tidewar: 7.45M Facebook + 3.82M mobile daily (March). Harvest Village mobile launches.
 
 - **Apr 2011** New **gacha team** (Project LEGENDS), revised: an **original high-fantasy world** (no national theme; sci-fi/future looks only as later skins), gorgeous anime-style art, built in 3 phases toward an **open-world action RPG** (2018–2019). Leads: **Yuni** (game director, ex-Harvest Village engineer), **Rina** (creative director), **Fajar** (economy + live ops, the guild's gacha veteran from MapleStory). Fair gacha rules: published odds, pity guarantee, no "complete the set" gacha, spending limits for minors, no cash-out. Phase 1 (2012): mobile hero-collection RPG in the world, ~Rp 45B. Phase 2 (2014–2015): 3D action gacha on phones, ~Rp 150B. Phase 3 (2018–2019): open-world action RPG for phones + PC + consoles, ~Rp 1T+. Same world and characters across all three. Art: Rina + top illustrators from Japan, Korea, China.
+- **Apr 2011** The world is named **AETHERIA** (working name). **30% of Prime's after-tax profit** goes into the Aetheria fund every month (before Mom/Jaka/Tommy splits). Deep lore: a lore team (lead writer Arini, Japanese scenario writer Kenji Morita, a historian-style lore keeper) writes a world bible: 10,000 years of history, gods, kingdoms, languages, mysteries planned to unfold over a decade. Music: composer Elias Varga + music director; full live-orchestra recordings, a theme for every kingdom and every major hero; later concerts.
 
 **Current position: April 2011. Vault ~600,648 BTC · Operating ~174,926 BTC.**
 
