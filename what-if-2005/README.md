@@ -248,7 +248,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Apr 2010** Inbound decisions: ✅ Apple (feature + WWDC invite; Laras + Reza go). ❌ Buyout offer, Silicon Valley investors, China license, Facebook's new payments (for now). Sari handles Lyto and Point Blank deals, press, and banks without ever naming Tommy. Lawyer files to cancel the bad-faith "Tidewar" trademark; Tidewar trademarks filed in 30+ countries.
 - **Apr 2010** **Taxes:** voluntary corrected filings for 2008–2009 (~Rp 28.5B including interest), split Mom 20% / Jaka 15% / Tommy rest. From now on ~25% corporate tax is deducted from company profits in every ledger. Prime moves to the Large Taxpayer Office with a dedicated account representative. No favors bought: influence only through legal means (associations, creative-industry programs, being the cleanest big taxpayer in the sector).
 
-**Current position: April 2010. Vault ~265,560 BTC · Operating wallet ~28,382 BTC.**
+- **May 2010** Sari builds a **Government & Legal Affairs** unit: top Jakarta law firm on retainer, the tax consultant (Ibu Ratna) full-time, an in-house compliance officer, a government-relations manager (ex-ministry, after the legal cooling-off period), industry associations and creative-industry programs, a crisis PR firm. Rule: always pay in full, nothing under the table.
+- **May 2010** **Plan B:** Jormungan Holdings Pte. Ltd. set up in Singapore (properly documented): holds the game IP and the international business, Singapore bank accounts, data backups and servers outside Indonesia. Indonesian operations continue as normal. The BTC Vault stays outside every company.
+
+**Current position: May 2010. Vault ~265,560 BTC · Operating wallet ~28,382 BTC.**
 
 ---
 
