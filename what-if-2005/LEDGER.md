@@ -77,6 +77,26 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## May – June 2009
+| Item | May | June |
+|---|---|---|
+| Melati → Tommy | 54.09 | 45.58 |
+| Kenanga + site | 27.56 | 27.56 |
+| Prime total (Mom / Jaka) | 6,475.94 (1,295.19 / 777.11) | 6,786.22 (1,357.24 / 814.35) |
+| Prime → Tommy | 4,403.64 | 4,614.63 |
+| Jormungan cafés (full month, 85%) | 411.40 | 411.40 |
+| JRM (40 → 70 warnets, 85%) | 479.40 | 1,050.60 |
+| **Total to Tommy** | **5,376.09** | **6,149.77** |
+| Studios + art | −628 | −628 |
+| **Into stocks (80%)** | **−3,798.47** | **−4,417.42** |
+| **Rupiah cash end of month** | **8,679.24** | **9,783.59** |
+| ₿ mined | 14,100 | 15,300 |
+
+Prime: Poker 1.16M → 1.23M daily · Harvest Village 1.52M → 1.70M daily · Poker Frenzy 66,306 / 60,691.
+BTC total end of June 2009: **82,350**.
+New stocks (May–Jun, 8.22B): banks 30%, Astra group 25%, energy 20%, US tech 25%.
+**Net worth end of June 2009: ~Rp 57B** (estimates; excl. Prime's value and BTC).
+
 ## March – April 2009
 | Item | March | April |
 |---|---|---|

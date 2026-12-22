@@ -1,4 +1,4 @@
-# TIDE KINGDOMS (working title): Game Design + Framework v1.0
+# TIDEWAR (formerly Tide Kingdoms): Game Design + Framework v1.0
 
 Prime Studios · March 2009 · Handover from Tommy to the studio
 Platforms: Facebook (Flash) at launch Jan 2010 → iPad Apr 2010 → iPhone. **One account everywhere.**
