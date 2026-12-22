@@ -77,6 +77,23 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## Sep – Nov 2008 (Tommy, Rp millions)
+| Month | Melati | Prime total (Mom 20%) | Tommy from Prime | Total to Tommy | Big moves | Rupiah cash |
+|---|---|---|---|---|---|---|
+| Sep 08 | 59.34 | 2,753.54 (550.71) | 2,202.83 | 2,288.34 | PT setup −20, trip + suits −70 | 4,932.06 |
+| Oct 08 | 99.73 (Dewan) | 3,530.16 (706.03) | 2,824.13 | 2,950.02 | $485K → Rp 5.0B → blue chips | 7,882.08 |
+| Nov 08 | 97.22 (Phreeoni) | 3,843.63 (768.73) | 2,613.67 (after Jaka 15%) | 2,738.45 | $200K → Rp 2.38B; gold −2,000 | 11,004.98 |
+Prime: Poker Frenzy 60,795 / 85,390 / 70,497 copies. Facebook games 1,591.54 / 1,891.99 / 2,493.79.
+
+## Investments (end of Nov 2008)
+| Asset | Cost | Value (est.) |
+|---|---|---|
+| Indonesian blue chips (Oct 28) | 5,000M @ IHSG ~1,115 | ~5,560M @ ~1,240 |
+| Gold (~6.9 kg) | 2,000M | ~2,000M |
+| USD for US stocks | $125,000 | ~1,487M @ 11,900 |
+
+## Net worth (end of November 2008): ~Rp 20.2B (excl. Prime's value; Mom's own assets separate)
+
 ## August 2008
 | Item | Rp millions |
 |---|---|

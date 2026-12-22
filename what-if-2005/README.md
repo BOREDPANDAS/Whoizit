@@ -167,7 +167,13 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Aug 19, 2008** Facebook's Platform Partnerships team emails Prime: Harvest Village has some of the best retention of any new app, grown without spam. Invitation to California.
 - **Sep 2008** Laras (product/tech) and Reza (business) go to Facebook in Palo Alto, suited and trained by Tommy. Tommy stays hidden ("our founder prefers privacy"). Result: **partnership**: featured placement, Great Apps program, early notice of Platform changes, and a joint push for Facebook's growth in Indonesia using Desa Panen. No exclusivity, no equity given.
 
-**Current position: September 2008.**
+- **Sep–Oct 2008** **PT Prime Interaktif Nusantara** founded. Holds Prime, jormungan.net, and the mining operation. Shares: Mom 85% (held for Tommy, private agreement), Jaka 15%. Jaka = President Director, Mom = Commissioner. Warnets stay outside the PT. Mom's 20% of Prime's net continues. PT terms apply from November.
+- **Sep–Oct 2008** The RF team runs the Dewan campaign on its own (Yoga leads). **Yoga wins a Dewan seat** in October. RF income +25%.
+- **Oct 28, 2008** Market bottom. $485K sold at ~10,300 → Rp 5.0B into Indonesian blue chips at IHSG ~1,111–1,150.
+- **Nov 2008** Rupiah touches 12,000. $200K sold at ~11,900 → Rp 2.0B into gold. $125K kept in dollars for US tech stocks (offshore account via the PT). MVP: Phreeoni card.
+- **Sep–Nov 2008** Facebook partnership boosts Prime: Poker 470K → 672K daily, Harvest Village 246K → 504K daily.
+
+**Current position: end of November 2008.**
 
 ---
 
