@@ -221,7 +221,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **May 2009** Tide Kingdoms renamed **TIDEWAR**. Laras = executive producer (Harvest Village + Tidewar), **Dito** promoted to Tidewar game director. 80% stock buying restarts: ~Rp 3.8B (May) + ~Rp 4.4B (June) into banks, Astra group, energy, US tech.
 - **Jun 2009** Tidewar **golden screens approved on the first try** (Rina's team, Bandung). **Team JRM finishes 2nd** in its first national Point Blank tournament. JRM: 70 partner warnets. BTC total: 82,350.
 
-**Current position: end of June 2009.**
+- **Jul 2009** Tommy's life: first family vacation (Bali) with Mom, siblings, and all three step siblings. Grew ~4 cm since February. Starts grade 8; best friend **Rizky** (the classmate who idolizes "king_ro") still doesn't know.
+
+**Current position: July 2009.**
 
 ---
 
