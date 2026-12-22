@@ -180,6 +180,11 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Jan 2, 2009** First monthly report meeting: 4 farm leaders, Laras (Prime), Jaka (PT + warnets). Reports every month from now on.
 - **Jan 3, 2009** Bitcoin's genesis block. **Jan 9** the first Bitcoin software is released; Prime's floor 3 starts mining (target ~10% of the network).
 
+- **Jan 2009** Bitcoin privacy: mined coins spread unevenly across many wallets; backups in Mom's safe + bank box. Reports approved: +2 RF PCs, Laras hires 4 programmers + 2 artists, Kenanga prepares for Point Blank. Blue chips Wave B (Rp 3B) set for Mar 2, 2009.
+- **Jan 2009** **Prime Studios** plan: Rp 5B budget for 2009, planned by Reza (business head). Facebook: Harvest Village 2.0 + a restaurant game + a crime/RPG game. Mobile: Poker Frenzy endless mode + a physics puzzle game + iPhone versions of the Facebook hits.
+- **Jan 2009** 80% of remaining free cash goes into stocks for the 2009–2010 recovery (Indonesian banks, Astra group, coal/energy rebound, more US tech).
+- **Crypto roadmap:** mine BTC 2009–2010, buy small amounts once a market exists (late 2009/2010), avoid keeping coins on exchanges (Mt. Gox collapses in Feb 2014), join the **Ethereum crowdsale (Jul–Aug 2014)** with some BTC, watch later coins case by case.
+
 **Current position: January 2009.**
 
 ---
