@@ -77,6 +77,31 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## March – April 2009
+| Item | March | April |
+|---|---|---|
+| Melati → Tommy | 63.69 | 45.99 |
+| Kenanga + site | 27.56 | 27.56 |
+| Prime total (Mom 20% / Jaka 15%) | 5,510.62 (1,102.12 / 661.27) | 6,409.77 (1,281.95 / 769.17) |
+| Prime → Tommy | 3,747.22 | 4,358.65 |
+| Jormungan cafés (half month, Tommy 85%) | – | 205.70 |
+| **Total to Tommy** | **3,838.47** | **4,637.90** |
+| Blue chips Wave B | −3,000 | – |
+| Prime Studios + Art Studio | −628 | −628 |
+| Café fit-out (rest) | −2,000 | – |
+| JRM Mangga Dua (bought + fit-out) | −2,000 | – |
+| JRM products + ops | – | −800 |
+| Vehicles | −1,970 | – |
+| Mining warehouse + power | – | −2,000 |
+| **Rupiah cash end of month** | **6,519.72** | **7,729.62** |
+| ₿ mined | 15,350 | 15,500 |
+
+Prime: Poker 1.07M → 1.12M daily · Harvest Village 1.28M → 1.40M daily · Poker Frenzy 44,741 / 73,252 copies.
+BTC total end of April 2009: **52,950**.
+
+Investments end of April 2009 (estimates): blue chips ~Rp 15.6B (cost 11B, IHSG ~1,700 est.), gold ~Rp 2.17B, US stocks ~$180K (~Rp 1.99B).
+**Net worth end of April 2009: ~Rp 43B** (incl. Tommy's 85% of cafés, JRM store, warehouse, vehicles; excl. Prime's value).
+
 ## February 2009
 | Item | Rp millions |
 |---|---|

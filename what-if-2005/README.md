@@ -215,7 +215,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Mar 2009** **JRM** hardware brand (lines: VENOM premium PCs, FANG peripherals, COIL warnet packages, HATCH budget). Team: **Bayu** = Brand & Esports lead (Team JRM), **Pak Darmawan** (hired, ex-electronics retail chain) = Operations & Retail. Sourcing, B2B sales, service, marketing teams (~35 people). **Fajar** replaces Bayu as farm leader (MapleStory + new games). Budget year 1 ~Rp 5.6B.
 
-**Current position: March 2009.**
+- **Mar 2009** Fleet bought (~Rp 1.97B): 2 light trucks + 4 installer vans (JRM), 3 insulated vans (Dapur Ibu), 3 cars for supervisors/ops, 1 family car with a driver. Blue chips **Wave B** (Rp 3B at the 2009 low, 1,256). SERPENT pilot at Kenanga.
+- **Apr 15, 2009** 🎉 **4 Jormungan Net Cafés open** (Depok, Kemanggisan, Grogol, Rawamangun). **Apr 20** JRM Mangga Dua flagship opens. Mining warehouse bought east of Jakarta. BTC total: 52,950.
+
+**Current position: end of April 2009.**
 
 ---
 
