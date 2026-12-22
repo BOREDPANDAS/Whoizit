@@ -304,7 +304,15 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **2012–2013 school year** Tommy: **rank 1 every semester**, math club captain, provincial math olympiad gold (turns down newspaper interviews). Full body routine with professionals: pediatric checkups, dermatologist, dentist + clear braces, nutritionist (meals from Dapur Ibu), personal trainer (age-appropriate strength + mobility), school swim team, 9 hours of sleep. +6 cm this year.
 
-**Current position: mid-2013. Tommy is 17. Vault ~608,251 BTC · Operating ~178,730 BTC.**
+- **Jan–Feb 2013** The first dedicated Bitcoin mining machines (ASICs) ship; Prime secures early units for the warehouse. 2013 mining: **28,600 BTC** (most in Jan–Mar before the network explodes).
+- **Q1 2013** **Jormungan Pay** gets its e-money license and launches in April (game top-ups, cafés, 1,000+ warnets, jormungan.net). **4.27M users** by December.
+- **2013** **Aetheria in Concert**: Elias's orchestra + Hana Mizuki, sold out in Tokyo and Jakarta.
+- **Apr 2013** Bitcoin's spring bubble (~$260), then the fall bubble: **~$1,150 peak (early Dec)**, ending the year ~$750.
+- **May–Aug 2013** Jormungan Capital sells half its Indonesian stocks into dollars before the mid-year market drop, then buys back cheaper in late August (index −24%, rupiah −20%).
+- **Aug 2013** 🏆 **Team JRM finishes 3rd at The International** in Seattle (~$290K prize, all to the players).
+- **Dec 2013** New Games Fund reaches its **Rp 4T cap**; contributions stop. Mobile MOBA in full production (launch 2014). Tidewar Facebook keeps declining (~2.1M); Tidewar mobile ~15.3M; Aetheria ~3.7M daily.
+
+**Current position: end of 2013. Tommy is 17. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
 

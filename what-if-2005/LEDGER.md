@@ -77,6 +77,26 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## 2013 (Rp millions)
+| Quarter | Tidewar FB / mobile (end) | Aetheria (end) | Prime pre-tax | New Games Fund (end) | Mom | Jaka | To Tommy | Into stocks |
+|---|---|---|---|---|---|---|---|---|
+| Q1 | 4.17M / 14.51M | 2.87M | 1,472,001 | 2.94T | 137,368 | 82,421 | 470,352 | 374,601 |
+| Q2 | 3.41M / 14.48M | 3.15M | 1,534,663 | 3.28T | 143,224 | 85,934 | 490,260 | 390,528 |
+| Q3 | 2.74M / 14.73M | 3.42M | 1,724,270 | 3.67T | 160,942 | 96,566 | 550,504 | 438,724 |
+| Q4 | 2.06M / 15.34M | 3.72M | 1,963,706 | **4.00T (cap)** | 205,377 | 123,226 | 701,580 | 559,584 |
+Rupiah cash end of 2013: ~971,859.
+₿ 2013 mined (ASICs): 28,600 → Vault 627,318 · Operating 188,263 · **Total 815,581**.
+
+## End of 2013 snapshot (estimates; rupiah ~12,100/$)
+| Asset | Value |
+|---|---|
+| Rupiah cash | ~0.97T |
+| Stocks (incl. the May–Aug round trip) | ~4.79T |
+| Tommy's part of Jormungan Capital | ~0.80T |
+| **Total (excl. Prime + BTC)** | **~Rp 6.6T (~$540M)** |
+| BTC 815,581 (at ~$750) | **~$612M** |
+| **Total incl. BTC** | **~$1.15 BILLION** |
+
 ## 2012 (Rp millions)
 Q1 2012 (Jan–Mar): about the same as Dec 2011, ~100,000/month to Tommy (~300,000 total, ~240,000 into stocks, cash +60,000). Harvest Village + Poker sold in March ($273M: half to the New Games Fund, half to Jormungan Capital).
 
