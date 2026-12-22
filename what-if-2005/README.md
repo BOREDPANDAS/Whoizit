@@ -251,7 +251,11 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **May 2010** Sari builds a **Government & Legal Affairs** unit: top Jakarta law firm on retainer, the tax consultant (Ibu Ratna) full-time, an in-house compliance officer, a government-relations manager (ex-ministry, after the legal cooling-off period), industry associations and creative-industry programs, a crisis PR firm. Rule: always pay in full, nothing under the table.
 - **May 2010** **Plan B:** Jormungan Holdings Pte. Ltd. set up in Singapore (properly documented): holds the game IP and the international business, Singapore bank accounts, data backups and servers outside Indonesia. Indonesian operations continue as normal. The BTC Vault stays outside every company.
 
-**Current position: May 2010. Vault ~265,560 BTC · Operating wallet ~28,382 BTC.**
+- **Apr 2010** Tidewar on iPad: ~411K iPad players in the first month; Apple features it.
+- **May 22, 2010** Bitcoin's famous pizza day (10,000 BTC for two pizzas). Tommy orders two pizzas for the warehouse crew, paid in rupiah.
+- **Jun 2010** Apple's developer conference: Laras + Reza attend; Tidewar shown on stage in a session, no design award. **Tidewar for iPhone** launches with the new iPhone (~333K players in week one). Tidewar on Facebook: ~1.75M daily.
+
+**Current position: end of June 2010. Vault ~360,065 BTC · Operating wallet ~69,333 BTC.**
 
 ---
 
