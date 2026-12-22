@@ -193,7 +193,11 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
     - **PT Jormungan Capital**: in-house fund for the family's money (stocks, US stocks, gold, Bitcoin treasury, venture bets, property). Rules: max 25% in one position, ≥15% cash, no borrowing. Outside money only later, with a proper license.
   - All investments move out of Jaka's personal accounts into Jormungan Capital.
 
-**Current position: January 2009.**
+- **Jan 2009** Harvest Village (~959K daily) passes Prime Poker (~927K). Poker Frenzy ~128K copies. Mining: 168 blocks = 8,400 BTC in the first month.
+- **Jan 2009** **SERPENT** billing system designed (Claude/Tommy) and built by Bimo's tech team: seat map, member cards, time packages, order-from-seat food menu, kitchen screen, points, remote PC control, game cache server, in-cafe bonuses for Prime games.
+- **Feb–Apr 2009** **Jormungan Net Café** brand: 4 high-end cafés near campuses (Depok/UI, Kemanggisan/Binus, Grogol/Trisakti-Untar, Rawamangun/UNJ), ~70 PCs each, buildings bought. Scouted by the 4 farm leaders. Jaka: new PT Jormungan Net under the holding, permits, lawyer; Anto + Gilang promoted to supervisors. Stock buying (80% rule) paused until May to fund it; Wave B stays.
+
+**Current position: end of January 2009.**
 
 ---
 

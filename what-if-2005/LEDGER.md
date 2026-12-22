@@ -77,6 +77,31 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## January 2009
+| Item | Rp millions |
+|---|---|
+| Melati (after leaders 12%) → Tommy | 73.29 |
+| Kenanga + site | 27.56 |
+| Prime: Facebook games (× 1.243) | 3,730.98 |
+| Prime: Poker Frenzy (128,013 copies @ 11,300) | 3,027.62 |
+| Prime: team (25 → growing) | −60.00 |
+| Prime total 6,698.60 → Mom 20% (1,339.72), Jaka 15% (803.83) | Tommy 4,555.05 |
+| **Total to Tommy** | **4,655.90** |
+| **Rupiah cash end of Jan 2009** | **16,919.45** |
+| ₿ Mined | 8,400 BTC (value: 0) |
+
+Reserved: Wave B 3.0B (Mar 2), Prime Studios 5.0B (2009), café project ~12.2B (Feb–Apr).
+
+## Jormungan Net Café project (Feb–Apr 2009)
+| Café | Building | Fit-out (~70 PCs, chairs, AC, genset, kitchen, network) | Total |
+|---|---|---|---|
+| Depok (UI) | ~1.5B | ~1.5B | ~3.0B |
+| Kemanggisan (Binus) | ~1.6B | ~1.5B | ~3.1B |
+| Grogol (Trisakti/Untar) | ~1.8B | ~1.5B | ~3.3B |
+| Rawamangun (UNJ) | ~1.3B | ~1.5B | ~2.8B |
+| **Total** | **~6.2B** | **~6.0B** | **~12.2B** |
+Expected per café: ~Rp 196M revenue/month, ~Rp 128M net → payback ~2 years (buildings keep their value).
+
 ## December 2008
 | Item | Rp millions |
 |---|---|
