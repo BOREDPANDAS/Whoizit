@@ -318,7 +318,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Sep 2014** 🚀 **HEROFALL** (Prime's mobile 5v5 MOBA) launches worldwide: 20.2M downloads and ~4.7M daily players in month one. Team JRM's new champions are its ambassadors.
 - **2014 mining** ~425 BTC (Jan–Sep). The mining era is over.
 
-**Current position: end of September 2014. Tommy is 18. Vault ~608,251 BTC · Operating ~178,730 BTC.**
+- **Oct 2014** Tommy (18, has his KTP) opens his **own BCA account** in his own name: an ordinary savings account, first deposit Rp 500,000, standing in the normal queue. The old junior account (opened by Mom in 2006) is converted. Claude raises the next legal step: moving Mom's 85% nominee stake in PT Jormungan Holding into Tommy's name, with tax paid in full.
+
+**Current position: October 2014. Tommy is 18. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
 
