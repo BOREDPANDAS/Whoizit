@@ -77,6 +77,13 @@ Kept: Maya Card sold to Reza at buyout (Jul 2007).
 | Jul 1, 2007 | BUMI Wave 8 (64,000 @ ~2,600) | -166.40M | 0.11M |
 | Jul 2007 | Melati 77.23 / Kenanga 3.16 / site 13.12 / Prime 25.69 / Maya 21.60 | +140.80M | 140.91M |
 
+## Ether (from Jul 30, 2015)
+| Date | ETH held | Price (approx.) | Value |
+|---|---|---|---|
+| Aug 7, 2015 | ~5,000,000 | ~$2.80 | ~$14M |
+| Sep 2015 | ~5,000,000 | ~$1.00 | ~$5M |
+Cost basis: ~2,500 BTC bought with cash in 2014 (~$1.55M). Stored in the Ether Vault; never sold.
+
 ## 2014, Jan–Sep (Rp millions)
 | Quarter | Tidewar FB / mobile (end) | Aetheria (end) | Prime pre-tax | Mom | Jaka | To Tommy | Into stocks |
 |---|---|---|---|---|---|---|---|
