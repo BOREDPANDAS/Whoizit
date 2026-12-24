@@ -322,6 +322,8 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Oct 2014** Tommy visits the Aetheria team with coffee for everyone. Status: ~4.6M daily players, ~$34M/month after store fees, v2.4 live, story Chapter 9 of a planned 12-chapter first arc. Phase 2 (open-world engine prototype) has a small hidden team of 40. Tommy approves the "Chapter 10 cliffhanger" plan and a Global Fan Festival.
 
+- **Oct 2014** Tommy's "Character Bible" order for Aetheria: every character (heroes AND villains) gets a full life story, a flaw, a want vs. a need, and **their own theme song**, built from leitmotifs that return across the story. Main villain **Varethos, the Hollow King** gets the boss theme everyone will recognize. New spending: writers' room of 25 (+$3M/yr), full live orchestra + choir for every character theme (+$12M/yr), voice cast in 4 languages, a lore team with a world encyclopedia. Total extra ~$40M/year, approved.
+
 **Current position: October 2014. Tommy is 18. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
