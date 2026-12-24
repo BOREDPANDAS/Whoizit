@@ -328,7 +328,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Feb 14, 2015** 💔 **Aetheria Chapter 10, "The Last Lesson"** releases: Kael dies. Daily players 4.75M → peak 5.7M, settling at 5.39M. #1 worldwide trend for 47 hours. ~102K fan artworks in the first month. Monthly income x1.45 (Kael's memorial banner + soundtrack). Kael's theme "Three Notes" hits #1 on Japan's game music charts.
 
-**Current position: February 2015. Tommy is 18. Vault ~608,251 BTC · Operating ~178,730 BTC.**
+- **Feb 2015** Tommy hears **"Hollow Crown"** first (Elias: 80-piece orchestra, 60-voice choir, Hana Mizuki sings the lullaby). Released with Chapter 11 as Varethos's boss theme.
+- **Aug 2015** 🎉 **Aetheria Fan Festival 2015**: Tokyo 56K, Jakarta 75K, Los Angeles 31K visitors over 2 days each; 11.3M watched the livestream. Chapter 11 reveal on stage: **Varethos becomes a temporary ally**. "Hollow Crown" live with full orchestra closes every show.
+
+**Current position: August 2015. Tommy is 19. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
 
