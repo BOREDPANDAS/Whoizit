@@ -324,7 +324,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Oct 2014** Tommy's "Character Bible" order for Aetheria: every character (heroes AND villains) gets a full life story, a flaw, a want vs. a need, and **their own theme song**, built from leitmotifs that return across the story. Main villain **Varethos, the Hollow King** gets the boss theme everyone will recognize. New spending: writers' room of 25 (+$3M/yr), full live orchestra + choir for every character theme (+$12M/yr), voice cast in 4 languages, a lore team with a world encyclopedia. Total extra ~$40M/year, approved.
 
-**Current position: October 2014. Tommy is 18. Vault ~608,251 BTC · Operating ~178,730 BTC.**
+- **Nov 2014** Sari brings in **4 story consultants** (fictional): Laksmi Hadiwijaya (Indonesian literary novelist, "Story Keeper"), Kaito Morisaki (Japanese light-novel author, characters & party banter), Han Seo-yun (Korean web-novel author, pacing & cliffhangers), Marcus Bell (US sitcom writer, comedy). Monthly "table reads": cast reads every scene aloud before it's final. New rules: every side quest has one laugh and one feeling; companions talk to each other while exploring.
+
+**Current position: November 2014. Tommy is 18. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
 
