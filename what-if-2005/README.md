@@ -326,7 +326,9 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Nov 2014** Sari brings in **4 story consultants** (fictional): Laksmi Hadiwijaya (Indonesian literary novelist, "Story Keeper"), Kaito Morisaki (Japanese light-novel author, characters & party banter), Han Seo-yun (Korean web-novel author, pacing & cliffhangers), Marcus Bell (US sitcom writer, comedy). Monthly "table reads": cast reads every scene aloud before it's final. New rules: every side quest has one laugh and one feeling; companions talk to each other while exploring.
 
-**Current position: November 2014. Tommy is 18. Vault ~608,251 BTC · Operating ~178,730 BTC.**
+- **Feb 14, 2015** 💔 **Aetheria Chapter 10, "The Last Lesson"** releases: Kael dies. Daily players 4.75M → peak 5.7M, settling at 5.39M. #1 worldwide trend for 47 hours. ~102K fan artworks in the first month. Monthly income x1.45 (Kael's memorial banner + soundtrack). Kael's theme "Three Notes" hits #1 on Japan's game music charts.
+
+**Current position: February 2015. Tommy is 18. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
 
