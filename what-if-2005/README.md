@@ -331,7 +331,10 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 - **Feb 2015** Tommy hears **"Hollow Crown"** first (Elias: 80-piece orchestra, 60-voice choir, Hana Mizuki sings the lullaby). Released with Chapter 11 as Varethos's boss theme.
 - **Aug 2015** 🎉 **Aetheria Fan Festival 2015**: Tokyo 56K, Jakarta 75K, Los Angeles 31K visitors over 2 days each; 11.3M watched the livestream. Chapter 11 reveal on stage: **Varethos becomes a temporary ally**. "Hollow Crown" live with full orchestra closes every show.
 
-**Current position: August 2015. Tommy is 19. Vault ~608,251 BTC · Operating ~178,730 BTC.**
+- **Aug 2015** Phase 2 status: ~10 months in, team grown 40 → 180. 3 regions playable inside the studio (the valley, a coastal city, a snow mountain). Not ready to ship; target launch **2017** (PC + PlayStation 4 + high-end phones, cross-save).
+- **Sep 2015** 🎬 **AETHERIA: SKYBOUND** reveal trailer at Tokyo Game Show, announced by Sari. 28.1M views in 24 hours, 104.4M in a week. 3.4M pre-registrations/wishlists in the first month.
+
+**Current position: September 2015. Tommy is 19. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
 
