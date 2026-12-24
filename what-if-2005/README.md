@@ -320,6 +320,8 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Oct 2014** Tommy (18, has his KTP) opens his **own BCA account** in his own name: an ordinary savings account, first deposit Rp 500,000, standing in the normal queue. The old junior account (opened by Mom in 2006) is converted. Claude raises the next legal step: moving Mom's 85% nominee stake in PT Jormungan Holding into Tommy's name, with tax paid in full.
 
+- **Oct 2014** Tommy visits the Aetheria team with coffee for everyone. Status: ~4.6M daily players, ~$34M/month after store fees, v2.4 live, story Chapter 9 of a planned 12-chapter first arc. Phase 2 (open-world engine prototype) has a small hidden team of 40. Tommy approves the "Chapter 10 cliffhanger" plan and a Global Fan Festival.
+
 **Current position: October 2014. Tommy is 18. Vault ~608,251 BTC · Operating ~178,730 BTC.**
 
 ---
