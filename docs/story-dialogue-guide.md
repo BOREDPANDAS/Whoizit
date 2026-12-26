@@ -11,7 +11,8 @@ How to write conversation in the interactive FPS story so it sounds natural.
 4. **Don't name the emotion.** Show a pause, a look or a small action instead.
 5. **Let people miss each other.** They dodge questions, change the subject or
    answer something slightly different.
-6. **Use dry humor.** The speaker shouldn't sound like they know it's a joke.
+6. **Go easy on jokes.** One funny line in a scene is plenty. If every reply is
+   a comeback, everyone sounds like the same writer.
 7. **No cartoon villains.** Rivals are ordinary people with their own reasons.
 8. **Fit the age.** Kids are blunt and literal. They don't give speeches.
 9. **Keep big reactions rare.** A quiet first win leaves room for a loud final.
@@ -39,8 +40,27 @@ How to write conversation in the interactive FPS story so it sounds natural.
 >
 > After: "You play here a lot?" / "First time." / "Yeah, I could tell."
 
+## Why it can still sound written by AI
+
+- **Every reply lands.** Real talk has filler, repeats and lines that go nowhere.
+- **Everyone talks the same way.** Give each person their own habits. Do-hyun
+  rambles and jumps topics. Jin-woo says little. Mother asks practical things.
+- **It's too tidy.** Not every question gets an answer, and not every small
+  object or gesture has to mean something.
+- **Scenes end on a perfect line.** Stop when the moment is over, even if the
+  last thing said is about dinner.
+
+## Quiet chapters
+
+- Most chapters are ordinary days: school, practice, food, family.
+- A chapter doesn't need a rival, a deadline, a secret or a cliffhanger.
+- Small progress is enough. So is none.
+- Bring in a big moment only when earlier chapters have led to it.
+- Options at the end can be ordinary too.
+
 ## Quick check
 
 - Would a real person say this out loud?
 - Can the line be cut in half?
 - Is it telling the reader something the scene already shows?
+- Did the last three replies all sound clever? Make two of them plain.
