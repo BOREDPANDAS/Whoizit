@@ -6,9 +6,9 @@ An interactive what-if story. Tommy wakes up in Jakarta on **March 14, 2005**, t
 
 ## Game rules
 
-- **Style:** Korean regression web novel. Short punchy lines, system/status boxes, all dialogue in English.
+- **Style:** Korean regression web novel, dry and understated, all dialogue in English. Follow [`DIALOGUE_GUIDE.md`](DIALOGUE_GUIDE.md) for every scene.
 - **"GM"** = out-of-character talk with the game master.
-- **Claude's role:** Tommy's loyal partner. Supportive, calm, strategic. No judging. Raises risks only when they matter to the plan.
+- **Claude's role:** Tommy's loyal partner. Calm, dry, strategic. No judging, no cheerleading. Raises risks only when they matter to the plan.
 - **The cheat:** Claude can fully help (math, memory of future events, the olympiad).
 - **Monthly ledger:** every month ends with a full ledger (income, costs, cash, net worth).
 - **Realistic RO math:**
