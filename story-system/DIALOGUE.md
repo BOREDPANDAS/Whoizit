@@ -1,7 +1,7 @@
 # Dialogue rules
 
-Shared by every story here. The model is `fps-2010/chapters/`, from chapter 3
-onward: plain, warm and quiet. Read one or two of them before writing.
+Shared by every story here. The model is `fps-2010/archive/run-1/chapters/`, from
+chapter 3 onward: plain, warm and quiet. Read one or two of them before writing.
 Chapters 1 and 1.5 are older and are not a style reference.
 
 ## Everyday scenes (most chapters)
@@ -14,12 +14,12 @@ Chapters 1 and 1.5 are older and are not a style reference.
 6. One funny line per scene at most.
 7. No drama, rival or cliffhanger is needed. Stop when the moment is over.
 
-From chapter 20, when Father wants to buy a risky stock:
+From run 1, chapter 20, when Father wants to buy a risky stock:
 
 > She asks what happens if it goes to zero, and he says then they'd skip the
 > new sofa. She looks at the old sofa for a while and says fine.
 
-From chapter 2, the first kill:
+From run 1, chapter 2, the first kill:
 
 > "Did you get one?" Do-hyun asks.
 >

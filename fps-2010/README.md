@@ -6,6 +6,10 @@ System that grows only through real practice.
 
 Current numbers are in [`STATE.md`](STATE.md). Chapters are in [`chapters/`](chapters/).
 
+This is **run 2**, started from scratch. Run 1 is finished and kept in
+[`archive/run-1/`](archive/run-1/). Use it for style only. Its events, money and
+stats did not happen here.
+
 ## Rules
 
 - Second person ("you"), present tense. End with three or four options.
@@ -40,12 +44,12 @@ minus theirs. Communication counts only in team matches.
 
 | Name | Who |
 |---|---|
-| **Tommy Kang** | Born February 2000. Junior at a Yeouido securities firm in his first life. Called Min-jae in chapter 1, before he was renamed. |
-| **Father** | Works at a car parts company. Lost money in a fund in 2008. Now studies stocks with Tommy on Sundays. |
+| **Tommy Kang** | Born February 2000. Junior at a Yeouido securities firm in his first life. Studied and worked hard, and had little time for his family. |
+| **Father** | Works at a car parts company. Lost money in a fund in 2008. |
 | **Mother** | Runs the house and decides what's allowed. |
 | **Soo-ah** | Older sister, 13 in 2010. Reads a lot. |
-| **Do-hyun** | Best friend and duo partner. |
-| **Jin-woo** | Older boy from the PC bang. Very good player. |
+| **Do-hyun** | Sits at the next desk. Missing a front tooth. |
+| **Jin-woo** | Older boy from the PC bang. Very good player. Not met yet in run 2. |
 | **Grandmother** | Lives in Yesan. |
-| **Mr. Kim** | Father's colleague in purchasing. Lost borrowed money in August 2011. |
+| **Mr. Kim** | Father's colleague in purchasing. Not met yet in run 2. |
 | **Team Leader Oh** | Tommy's senior in his first life. "Never borrow to buy, keep some cash, know why you'd sell." |

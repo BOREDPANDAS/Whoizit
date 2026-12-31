@@ -20,7 +20,7 @@ any file, say so or ask. Don't invent a past event, price or number.
 
 1. **Pick the story.** "FPS" is `fps-2010`. "What if" or "2005" is
    `what-if-2005`. If it's unclear, ask. Never mix the two: both heroes are
-   called Tommy.
+   called Tommy. Never use events from an `archive/` folder.
 2. **Load**, in this order: `STATE.md`, `README.md`, `VOICES.md`,
    `story-system/DIALOGUE.md`, then the last two chapters or timeline entries.
 3. **Look up** only what the scene needs. Search older chapters for a person or
