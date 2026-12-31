@@ -54,3 +54,6 @@ Pick one or two:
 3. With the names hidden, can you tell who is speaking?
 4. Did two replies in a row sound clever? Make one plain.
 5. Does the ending try to be perfect? Cut the last line.
+6. Is every reply neat? Add a line that goes nowhere: a question about shoes,
+   a lost eraser.
+7. Is everyone short and dry? Give the talkative ones a longer, messier line.
