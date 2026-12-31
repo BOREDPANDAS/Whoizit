@@ -9,4 +9,6 @@ The repository root is a browser extension (see `README.md`).
    entries in `what-if-2005/LEDGER.md`.
 2. Read `what-if-2005/DIALOGUE_GUIDE.md` and follow it for every scene. It wins
    over the tone of older entries. Run its final check before sending.
-3. "GM" from the user means talk out of character.
+3. Write each scene with the prompt in Part 2 of `what-if-2005/DIALOGUE_PROMPT.md`.
+   Fill in "SCENE TO WRITE" yourself from the story and the user's choice.
+4. "GM" from the user means talk out of character.
