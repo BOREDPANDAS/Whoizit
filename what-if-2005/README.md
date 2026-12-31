@@ -6,7 +6,7 @@ An interactive what-if story. Tommy wakes up in Jakarta on **March 14, 2005**, t
 
 ## Game rules
 
-- **Style:** Korean regression web novel, dry and understated, all dialogue in English. Follow [`DIALOGUE_GUIDE.md`](DIALOGUE_GUIDE.md) for every scene.
+- **Style:** Korean regression web novel, plain and understated, all dialogue in English. Follow [`DIALOGUE.md`](../story-system/DIALOGUE.md) for every scene, with the voices in [`VOICES.md`](VOICES.md).
 - **"GM"** = out-of-character talk with the game master.
 - **Claude's role:** Tommy's loyal partner. Calm, dry, strategic. No judging, no cheerleading. Raises risks only when they matter to the plan.
 - **The cheat:** Claude can fully help (math, memory of future events, the olympiad).
@@ -336,7 +336,7 @@ Founded **Nov 1, 2005**. Emblem: a pixel serpent biting its tail (drawn by Rina)
 
 - **Jul 30, 2015** 💎 Ethereum goes live. Tommy's ~5,000,000 ETH (~7% of all Ether at launch) appear across ~200 addresses. Trading starts Aug 7 (~$2.80), falls to ~$1 by September (~$5M total). Plan: **"Ether Vault"** cold storage, same rules as the BTC Vault (3 encrypted backups, password memorized). Hold. Never put Ether into "The DAO" (hack coming June 2016). Watch for the long-term switch to staking.
 
-**Current position: September 2015. Tommy is 19. Vault ~608,251 BTC · Operating ~178,730 BTC.**
+**Current position: September 2015. Tommy is 19. See [`STATE.md`](STATE.md) for current numbers.**
 
 ---
 

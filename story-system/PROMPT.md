@@ -1,7 +1,8 @@
 # Korean web novel dialogue: how it works, and a prompt
 
 Part 1 explains the technique. Part 2 is a prompt you can paste into any AI chat.
-Voices for this story's characters are in [`DIALOGUE_GUIDE.md`](DIALOGUE_GUIDE.md).
+The rules used inside this repo are in [`DIALOGUE.md`](DIALOGUE.md). These
+techniques are for big moments. Everyday scenes should stay plain.
 
 ---
 
@@ -65,8 +66,9 @@ January 2008. The stock is falling. This is a sample, not part of the story.
 ## Part 2: The prompt
 
 ```text
-Write this scene like a well-translated Korean web novel: dry, quick and
-understated. Third person, past tense, close to the main character.
+Write this scene like a well-translated Korean web novel: plain, warm and
+understated. If the mood is everyday, let it be ordinary: small talk, no drama
+and no hook. Third person, past tense, close to the main character.
 
 BEFORE WRITING, decide silently:
 - What does each person want in this scene?
@@ -91,7 +93,7 @@ SCENE
 - Build pressure, then release it quickly. No page of celebration.
 - If someone is impressed, show it from outside: they go quiet, check the
   number again or guess the wrong reason.
-- End on an action, a question or an interruption. A quiet scene can just stop.
+- Stop when the moment is over. Save a cut-off ending for a big scene.
 
 DON'T
 - Praise the main character out loud.
@@ -99,7 +101,7 @@ DON'T
 - Explain things both speakers already know.
 - Give everyone a clever reply. One good line per scene is enough.
 - Use emojis, "smirked", "chuckled", "not X, but Y", or lists of three.
-- Use every technique in one scene. Two or three is plenty.
+- Use more than one or two techniques in a scene.
 
 AFTER WRITING, fix these silently, then show only the final scene:
 - Any line a tired person wouldn't say.
